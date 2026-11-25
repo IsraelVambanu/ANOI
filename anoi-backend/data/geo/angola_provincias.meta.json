@@ -1,0 +1,18 @@
+{
+  "fonte": "geoBoundaries gbOpen: Angola, ADM1 (províncias)",
+  "url": "https://www.geoboundaries.org/api/current/gbOpen/AGO/ADM1/",
+  "url_download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AGO/ADM1/geoBoundaries-AGO-ADM1_simplified.geojson",
+  "licenca": "Public Domain",
+  "detalhe_licenca": "nan",
+  "fonte_primaria": "U.S. Census Bureau",
+  "atribuicao": "geoBoundaries (William & Mary geoLab). Runfola, D. et al. (2020) geoBoundaries: A global database of political administrative boundaries. PLoS ONE 15(4): e0231866.",
+  "oficial": false,
+  "tipo_limites": "aproximados e não oficiais: compilação do geoBoundaries a partir de fontes públicas",
+  "ano_referencia": "2021",
+  "data_construcao": "Dec 12, 2023",
+  "data_acesso": "2026-11-25",
+  "simplificado": true,
+  "sha256_origem": "71796d87bc112f7969b92ca4c8beb2fa60a4e0a37c3a5e7801ee51a3e7e58c76",
+  "crs": "EPSG:4326",
+  "arredondamento": "coordenadas a 5 casas decimais"
+}

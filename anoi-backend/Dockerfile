@@ -9,6 +9,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY anoi ./anoi
 COPY data/processed ./data/processed
 COPY data/curated ./data/curated
+COPY data/geo ./data/geo
 COPY wsgi.py .
 
 RUN useradd --system --uid 10001 anoi

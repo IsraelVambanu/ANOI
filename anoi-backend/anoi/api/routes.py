@@ -6,9 +6,10 @@ from typing import Any, Optional
 
 from flask import Blueprint, Response, current_app, jsonify, request
 
+from ..data.geo import ESTADO_DISPONIVEL, ESTADO_INVALIDO
 from ..domain import breakeven, report as report_mod, scoring
+from ..domain.geo import PRECISAO_CENTROIDE, PRECISAO_TOCHA
 from ..services import FONTE_PAIS, FONTE_VOLUMES, AVISO_SATELITE, Service
-from ..domain.units import mm3_year_to_mmscfd
 from .errors import ApiError
 from .params import (b_float, b_map, json_body, model_params, q_bool, q_choice, q_float, q_int)
 
@@ -16,6 +17,42 @@ bp = Blueprint("api", __name__)
 
 LICENCAS = ("Dados EOG (Colorado School of Mines): CC BY-NC 4.0, uso não comercial com atribuição; uso comercial exige "
             "permissão (eog@mines.edu). Confirmar a licença dos ficheiros do Banco Mundial de 2026 e do GEM antes da fase comercial.")
+
+
+UNIDADES_FOCOS = {
+    "volume_mm3": "milhões de m³ por ano",
+    "volume_mmscfd": "milhões de pés cúbicos padrão por dia (MMscf/d); = milhões de m³ × 35,315 ÷ 365",
+    "participacao_nacional": "fração (0 a 1) da queima nacional do mesmo ano; o total vem da série do país do Banco Mundial",
+    "variacao_anual": "fração face ao ano anterior (0,12 = +12 %); null se o ano anterior não existe ou foi zero",
+    "lat_lon": "graus decimais, WGS 84 (EPSG:4326); a geometria GeoJSON usa [lon, lat]",
+    "dispersao_max_km": "km em linha recta entre as duas tochas mais afastadas do local; null se há uma só tocha",
+}
+
+PRECISAO_FOCOS = {
+    "campo": "properties.precisao_geografica",
+    "tipos": {
+        PRECISAO_TOCHA: "O local tem uma só tocha: o ponto é a coordenada de detecção por satélite dessa tocha (GFMR).",
+        PRECISAO_CENTROIDE: "O local agrega várias tochas: o ponto é um centroide derivado (ponderado pelo volume do ano mais "
+                            "recente, fixo entre anos) e não corresponde a nenhuma instalação. As coordenadas de cada tocha "
+                            "vão em properties.tochas e a dispersão em properties.dispersao_max_km.",
+    },
+    "origem_coordenadas": "Ficheiro por tocha do Banco Mundial (GFMR). As coordenadas não mudam ao longo dos anos.",
+    "limitacoes": [
+        "Nenhuma coordenada é a posição levantada ou cadastral de uma instalação: são posições de detecção de tochas por satélite "
+        "(ou derivadas delas).",
+        "O ficheiro não indica a precisão posicional; trate-a como da ordem da resolução do sensor (centenas de metros) até "
+        "confirmar na metodologia (fonte F07 do inventário).",
+        "O ponto de um local com várias tochas pode estar entre tochas, e em plataformas offshore o ponto fica no mar.",
+        "Não há atribuição de focos a províncias; os focos offshore não caem em nenhum polígono provincial.",
+    ],
+}
+
+AVISOS_MAPA_FOCOS = [
+    AVISO_SATELITE,
+    "Só entram locais com queima (> 0) no ano pedido. Um ano sem queima num local não significa que o local deixou de existir.",
+    "regime_eog só existe para o ano mais recente; vem a null nos restantes anos.",
+    "operador, tipo e localizacao são os do ficheiro GFMR e não variam com o ano.",
+]
 
 
 def svc() -> Service:
@@ -169,30 +206,91 @@ def location_report(slug: str):
     return resp
 
 
+def _fmt_anos(anos: list[int]) -> str:
+    return f"{anos[0]}–{anos[-1]}" if anos == list(range(anos[0], anos[-1] + 1)) else ", ".join(map(str, anos))
+
+
+def _ano_dos_focos() -> int:
+    """`ano` do pedido, validado contra os anos que existem nos dados por tocha; por omissão o mais recente."""
+    anos = current_app.extensions["anoi_repo"].location_years
+    ano = q_int("ano")                       # 400 se não for inteiro
+    if ano is None:
+        return anos[-1]
+    if ano not in anos:
+        raise ApiError(f"Ano {ano} indisponível: os dados de focos cobrem {_fmt_anos(anos)}. "
+                       f"Omita 'ano' para obter {anos[-1]}.",
+                       details={"parametro": "ano", "valor": ano, "anos_disponiveis": anos, "ano_mais_recente": anos[-1]},
+                       status=422, code="ano_indisponivel")
+    return ano
+
+
 @bp.get("/map/geojson")
 def geojson():
-    """Locais com queima num ano disponível, em GeoJSON (para folium, Leaflet, QGIS)."""
+    """Locais com queima no ano pedido (por omissão o mais recente), em GeoJSON (para o globo 3D, folium, Leaflet, QGIS)."""
     s = svc()
-    ano = q_int("ano", s.repo.latest_year, min(s.repo.years), max(s.repo.years))
-    if ano not in s.repo.years:
-        raise ApiError(f"Ano sem dados: {ano}. Anos disponíveis: {s.repo.years[0]}–{s.repo.years[-1]}.")
+    repo = current_app.extensions["anoi_repo"]
     min_mm3 = q_float("min_mm3", 0.0, 0.0)
-    feats = []
-    for l in s.repo.locations.values():
-        i = s.summary(l)
-        volume = l.series.get(ano, 0.0)
-        total = s.repo.country_total_mm3(ano)
-        if volume <= 0 or volume < min_mm3:
-            continue
-        i.update({"ano": ano, "volume_mm3": round(volume, 3),
-                  "volume_mmscfd": round(mm3_year_to_mmscfd(volume), 3),
-                  "participacao_nacional": round(100 * volume / total, 4) if total else None})
-        feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [l.lon, l.lat]},
-                      "properties": {k: i[k] for k in ("slug", "nome", "operador", "tipo", "localizacao", "ano",
-                                                       "volume_mm3", "volume_mmscfd", "participacao_nacional",
-                                                       "variacao_anual", "regime_eog")}})
-    feats.sort(key=lambda f: -f["properties"]["volume_mm3"])
-    return ok({"type": "FeatureCollection", "features": feats}, **_fonte_locais(n=len(feats), ano=ano))
+    ano = _ano_dos_focos()
+    feats = s.map_features(ano, min_mm3)
+    return ok({"type": "FeatureCollection", "features": feats},
+              **_fonte_locais(n=len(feats), ano=ano, ano_mais_recente=repo.location_years[-1],
+                              anos_disponiveis=repo.location_years, min_mm3=min_mm3, unidades=UNIDADES_FOCOS,
+                              precisao_geografica=PRECISAO_FOCOS, avisos=AVISOS_MAPA_FOCOS, licenca=LICENCAS,
+                              fonte_participacao_nacional=FONTE_PAIS))
+
+
+def _provincias_info() -> dict:
+    """Metadados da camada de províncias; com a camada indisponível, diz porquê."""
+    repo = current_app.extensions["anoi_repo"]
+    base = {"rota": "/api/v1/map/provinces", "geometria": "Polygon | MultiPolygon",
+            "crs": "WGS 84 (EPSG:4326), coordenadas [lon, lat] em graus decimais"}
+    camada = repo.provinces
+    if camada is None:
+        motivo = ("Os ficheiros de limites provinciais estão instalados mas são inválidos (ver os logs do servidor)."
+                  if repo.provinces_state == ESTADO_INVALIDO else
+                  "Os limites provinciais não estão instalados neste servidor (ver README, «Limites provinciais»).")
+        return {**base, "disponivel": False, "estado": repo.provinces_state, "motivo": motivo}
+    m = camada.meta
+    oficial = m["oficial"]
+    avisos = list(m.get("avisos") or [])
+    avisos.append("Limites oficiais, na versão indicada em «fonte» e «ano_referencia»." if oficial else
+                  "Limites NÃO oficiais, aproximados e (se «simplificado») generalizados, para visualização: não têm valor "
+                  "legal ou administrativo e não servem para licenciamento, delimitação de blocos ou direitos.")
+    avisos.append("A divisão administrativa de Angola mudou (a reorganização de 2024 passou as províncias de 18 para 21, "
+                  "a confirmar): compare o ano de referência da fonte com a divisão em vigor.")
+    avisos.append("Os focos não são atribuídos a províncias; esta camada é só de contexto visual.")
+    campos = ("fonte", "url", "url_download", "licenca", "detalhe_licenca", "atribuicao", "oficial", "tipo_limites",
+              "ano_referencia", "data_construcao", "data_acesso", "simplificado", "sha256_origem")
+    return {**base, "disponivel": True, "estado": ESTADO_DISPONIVEL,
+            "n_unidades": len(camada.collection["features"]), **{k: m[k] for k in campos if k in m},
+            "versao_limites": camada.version, "avisos": avisos}
+
+
+@bp.get("/map/provinces")
+def provinces():
+    """Limites provinciais de Angola em GeoJSON (Polygon/MultiPolygon), com `id` e `nome` em cada feature."""
+    repo = current_app.extensions["anoi_repo"]
+    info = _provincias_info()
+    if not info["disponivel"]:
+        raise ApiError(info["motivo"], details={"estado": info["estado"]}, status=503, code="limites_indisponiveis")
+    info.pop("rota"), info.pop("disponivel"), info.pop("estado")
+    return ok(repo.provinces.collection, camada="provincias", n=info.pop("n_unidades"), **info)
+
+
+@bp.get("/map/meta")
+def map_meta():
+    """Anos, fontes, unidades e avisos de cada camada do mapa (para o front montar controlos e legendas)."""
+    s = svc()
+    repo = current_app.extensions["anoi_repo"]
+    anos = repo.location_years
+    focos = {
+        "rota": "/api/v1/map/geojson", "geometria": "Point", "parametros": {"ano": anos, "min_mm3": "número >= 0"},
+        "anos": anos, "ano_mais_recente": anos[-1], "ano_padrao": anos[-1],
+        "focos_por_ano": [{"ano": a, "n_focos": n} for a, n in s.focos_por_ano().items()],
+        "fonte": FONTE_VOLUMES, "fonte_participacao_nacional": FONTE_PAIS, "licenca": LICENCAS,
+        "unidades": UNIDADES_FOCOS, "precisao_geografica": PRECISAO_FOCOS, "avisos": AVISOS_MAPA_FOCOS,
+    }
+    return ok({"pais": "Angola", "camadas": {"focos": focos, "provincias": _provincias_info()}})
 
 
 # ---------------------------------------------------------------- priorização

@@ -10,6 +10,8 @@ from typing import Optional
 
 import pandas as pd
 
+from .geo import ESTADO_NAO_INSTALADO, ProvinceLayer, load_province_layer
+
 log = logging.getLogger("anoi.data")
 
 LOCAIS_COLS = {"flare_id", "local", "operador", "tipo", "localizacao", "nivel_queima", "lat", "lon", "ano",
@@ -21,6 +23,15 @@ ESTADOS_VALIDOS = {"verificado", "aproximado", "por verificar"}
 
 class DataError(RuntimeError):
     """Os ficheiros de dados estão em falta ou inválidos."""
+
+
+@dataclass(frozen=True)
+class Flare:
+    """Uma tocha individual do ficheiro GFMR: coordenada de detecção (fixa ao longo dos anos) e série de volumes."""
+    flare_id: str
+    lat: float
+    lon: float
+    series: dict[int, float] = field(repr=False)          # ano -> milhões de m³
 
 
 @dataclass(frozen=True)
@@ -38,6 +49,7 @@ class Location:
     regime_eog: Optional[str] = None                       # regime EOG da maior tocha no último ano
     meses_detectados: Optional[int] = None
     meses_observaveis: Optional[int] = None
+    flares: tuple[Flare, ...] = ()                         # tochas que compõem o local (ordenadas por flare_id)
 
 
 def _read_csv(path: Path, required: set[str], **kw) -> pd.DataFrame:
@@ -60,7 +72,9 @@ def _opt_str(v) -> Optional[str]:
 
 class Repository:
     def __init__(self, locations: dict[str, Location], country: pd.DataFrame, infra: list[dict],
-                 evaluations: dict, texts: dict, manifest: dict, fingerprint: str, sources: Optional[list] = None):
+                 evaluations: dict, texts: dict, manifest: dict, fingerprint: str, sources: Optional[list] = None,
+                 location_years: Optional[list[int]] = None, provinces: Optional[ProvinceLayer] = None,
+                 provinces_state: str = ESTADO_NAO_INSTALADO):
         self.locations = locations
         self.country = country.set_index("ano").sort_index()
         self.infra = infra
@@ -71,6 +85,11 @@ class Repository:
         self.sources = sources or []
         self.years = sorted(int(y) for y in self.country.index)
         self.latest_year = self.years[-1]
+        # anos em que há linhas por tocha (os focos); é contra esta lista que o mapa valida o parâmetro `ano`
+        self.location_years = sorted(location_years) if location_years is not None else \
+            sorted({a for l in locations.values() for a in l.series})
+        self.provinces = provinces
+        self.provinces_state = provinces_state
 
     # ---- carregamento -------------------------------------------------
     @classmethod
@@ -103,13 +122,17 @@ class Repository:
             pesos = ref["volume_mm3"] if ref["volume_mm3"].sum() > 0 else pd.Series(1.0, index=ref.index)
             lat = float((ref["lat"] * pesos).sum() / pesos.sum())
             lon = float((ref["lon"] * pesos).sum() / pesos.sum())
+            flares = tuple(
+                Flare(flare_id=str(fid), lat=float(fg["lat"].iloc[0]), lon=float(fg["lon"].iloc[0]),
+                      series={int(a): float(v) for a, v in fg.groupby("ano")["volume_mm3"].sum().items()})
+                for fid, fg in sorted(g.groupby("flare_id"), key=lambda kv: kv[0]))
             locations[slug] = Location(
                 slug=slug, nome=str(dom["local"]), operador=str(dom["operador"]), tipo=str(dom["tipo"]),
                 localizacao=str(dom["localizacao"]), nivel_queima=str(dom["nivel_queima"]),
                 lat=round(lat, 6), lon=round(lon, 6), flare_ids=tuple(sorted(g["flare_id"].unique())),
                 series=serie, regime_eog=_opt_str(dom.get("regime_eog")),
                 meses_detectados=_opt_int(dom.get("meses_detectados")),
-                meses_observaveis=_opt_int(dom.get("meses_observaveis")))
+                meses_observaveis=_opt_int(dom.get("meses_observaveis")), flares=flares)
 
         infra = []
         for r in infra_df.to_dict("records"):
@@ -131,8 +154,10 @@ class Repository:
         if fontes_path.exists():
             fontes = [{k: (None if pd.isna(v) else v) for k, v in r.items()}
                       for r in pd.read_csv(fontes_path, keep_default_na=False, na_values=[""]).to_dict("records")]
+        provincias, estado_prov = load_province_layer(data_dir / "geo")
         repo = cls(locations, pais, infra, _json("avaliacoes_equipa.json"), _json("fichas_texto.json"),
-                   manifest, h.hexdigest()[:16], fontes)
+                   manifest, h.hexdigest()[:16], fontes, location_years=sorted(int(a) for a in locais["ano"].unique()),
+                   provinces=provincias, provinces_state=estado_prov)
         log.info("dados carregados: %d locais, %d linhas tocha-ano, anos %s-%s", len(locations), len(locais),
                  repo.years[0], repo.years[-1])
         return repo

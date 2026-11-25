@@ -6,7 +6,7 @@ from typing import Mapping, Optional
 from .data.repository import Location, Repository
 from .domain import breakeven, indicators as ind, report, scoring
 from .domain.errors import DomainError
-from .domain.geo import haversine_km
+from .domain.geo import classify_precision, haversine_km, max_spread_km
 from .domain.units import mm3_year_to_mmscfd
 
 FONTE_VOLUMES = "Banco Mundial (GFMR) / Colorado School of Mines (EOG): Flare-Volume-Estimates-by-individual-Flare-Location-2012-2025"
@@ -34,8 +34,8 @@ class Service:
             raise NotFound(f"Local {slug!r} não encontrado")
         return loc
 
-    def indicators(self, loc: Location, ano_inicio_offset: int = 3) -> dict:
-        ano = self.repo.latest_year
+    def indicators(self, loc: Location, ano_inicio_offset: int = 3, ano: Optional[int] = None) -> dict:
+        ano = self.repo.latest_year if ano is None else ano
         ano_ini = ano - ano_inicio_offset
         v = loc.series.get(ano, 0.0)
         total = self.repo.country_total_mm3(ano)
@@ -56,8 +56,8 @@ class Service:
             "nota_persistencia_auto": ind.auto_persistence_note(loc.series, ano),
         }
 
-    def summary(self, loc: Location) -> dict:
-        i = self.indicators(loc)
+    def summary(self, loc: Location, ano: Optional[int] = None) -> dict:
+        i = self.indicators(loc, ano=ano)
         return {
             "slug": loc.slug, "nome": loc.nome, "operador": loc.operador, "tipo": loc.tipo,
             "localizacao": loc.localizacao, "nivel_queima": loc.nivel_queima, "lat": loc.lat, "lon": loc.lon,
@@ -66,6 +66,53 @@ class Service:
             "participacao_nacional": _r(i["participacao_nacional"], 4), "variacao_anual": _r(i["variacao_anual"], 4),
             "persistencia_5a": i["persistencia_5a"],
         }
+
+    # --------------------------------------------------------------------- mapa
+    def map_feature(self, loc: Location, ano: int) -> dict:
+        """Feature GeoJSON de um local para `ano`. A geometria é fixa entre anos (não salta ao mudar o ano).
+
+        Com uma só tocha, o ponto é a coordenada de detecção dessa tocha. Com várias, é o centroide ponderado
+        (pelo volume do ano mais recente) e fica identificado como tal, com a dispersão máxima entre tochas.
+        """
+        i = self.summary(loc, ano)
+        precisao = classify_precision(len(loc.flares))
+        dispersao = max_spread_km([(f.lat, f.lon) for f in loc.flares])
+        if precisao == "tocha_unica":
+            origem = "Banco Mundial (GFMR): coordenada de detecção por satélite da tocha; não é a posição levantada da instalação"
+        else:
+            origem = (f"Derivada: centroide das coordenadas GFMR de {len(loc.flares)} tochas, ponderado pelo volume de "
+                      f"{self.repo.latest_year}; não corresponde a nenhuma instalação em concreto")
+        props = {
+            "slug": i["slug"], "nome": i["nome"], "lat": loc.lat, "lon": loc.lon, "ano": i["ano"],
+            "volume_mm3": i["volume_mm3"], "volume_mmscfd": i["volume_mmscfd"],
+            "participacao_nacional": i["participacao_nacional"], "variacao_anual": i["variacao_anual"],
+            "operador": i["operador"], "tipo": i["tipo"], "localizacao": i["localizacao"],
+            # o regime EOG só existe para o ano mais recente; não se atribui a anos anteriores
+            "regime_eog": i["regime_eog"] if ano == self.repo.latest_year else None,
+            "n_tochas": len(loc.flares), "precisao_geografica": precisao,
+            "dispersao_max_km": None if dispersao is None else round(dispersao, 2),
+            "origem_coordenadas": origem,
+            "tochas": [{"flare_id": f.flare_id, "lat": f.lat, "lon": f.lon,
+                        "volume_mm3": round(f.series.get(ano, 0.0), 3)} for f in loc.flares],
+        }
+        return {"type": "Feature", "geometry": {"type": "Point", "coordinates": [loc.lon, loc.lat]}, "properties": props}
+
+    def map_features(self, ano: int, min_mm3: float = 0.0) -> list[dict]:
+        """Locais com queima em `ano` (volume > 0 e >= min_mm3), do maior para o menor."""
+        feats = []
+        for loc in self.repo.locations.values():
+            f = self.map_feature(loc, ano)
+            v = f["properties"]["volume_mm3"]            # já arredondado: mesmo critério do /map/geojson anterior
+            if v <= 0 or v < min_mm3:
+                continue
+            feats.append(f)
+        feats.sort(key=lambda f: (-f["properties"]["volume_mm3"], f["properties"]["slug"]))
+        return feats
+
+    def focos_por_ano(self) -> dict[int, int]:
+        """Número de locais com queima (> 0) em cada ano com dados."""
+        return {a: sum(1 for l in self.repo.locations.values() if l.series.get(a, 0.0) > 0)
+                for a in self.repo.location_years}
 
     def detail(self, loc: Location) -> dict:
         d = self.summary(loc)
