@@ -1,0 +1,1051 @@
+flare_id,local,operador,tipo,localizacao,nivel_queima,lat,lon,ano,volume_mm3,slug,n_clear_eog,meses_detectados,meses_observaveis,regime_eog,mmscfd
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2012,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2013,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2014,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2015,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2016,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2017,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2018,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2019,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2020,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2021,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2022,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2023,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2024,0.0,agogo,0,0,0,insufficient_observations,0.0
+s_38191,Agogo,Azule Energy,OIL,OFFSHORE,Small,-6.133656,10.850728,2025,44.807951,agogo,310,6,12,intermittent,4.3353
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2012,45.983763,angola-lng,,,,,4.4491
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.11845,12.337575,2013,141.32542,angola-lng,,,,,13.6737
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2014,29.183785,angola-lng,,,,,2.8236
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2015,18.309958,angola-lng,,,,,1.7716
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.11845,12.337575,2016,347.769465,angola-lng,,,,,33.6479
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2017,25.168459,angola-lng,,,,,2.4351
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2018,32.62109,angola-lng,,,,,3.1562
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2019,16.988364,angola-lng,,,,,1.6437
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2020,21.977788,angola-lng,,,,,2.1264
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2021,9.799528,angola-lng,,,,,0.9481
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2022,10.172298,angola-lng,,,,,0.9842
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2023,7.44501,angola-lng,,,,,0.7203
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2024,47.316882,angola-lng,,,,,4.5781
+s_1989,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.11845,12.337575,2025,47.00156,angola-lng,,,,,4.5476
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.119939,12.343789,2012,97.163413,angola-lng,,,,,9.4009
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.119939,12.343789,2013,221.74103,angola-lng,,,,,21.4542
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.119939,12.343789,2014,67.234886,angola-lng,,,,,6.5052
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2015,3.519829,angola-lng,,,,,0.3406
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Large,-6.119939,12.343789,2016,563.080372,angola-lng,,,,,54.48
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2017,35.931318,angola-lng,,,,,3.4765
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.119939,12.343789,2018,73.070264,angola-lng,,,,,7.0698
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2019,14.903243,angola-lng,,,,,1.4419
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2020,21.068535,angola-lng,,,,,2.0385
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2021,39.763133,angola-lng,,,,,3.8472
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2022,16.495263,angola-lng,,,,,1.596
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.119939,12.343789,2023,41.997632,angola-lng,,,,,4.0634
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.119939,12.343789,2024,53.287073,angola-lng,,,,,5.1557
+s_1997,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.119939,12.343789,2025,90.921009,angola-lng,,,,,8.7969
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2012,13.693365,angola-lng,,,,,1.3249
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.114608,12.3329,2013,69.999695,angola-lng,,,,,6.7727
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2014,28.186659,angola-lng,,,,,2.7272
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2015,30.390056,angola-lng,,,,,2.9403
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Medium,-6.114608,12.3329,2016,174.849518,angola-lng,,,,,16.9173
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2017,15.664461,angola-lng,,,,,1.5156
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2018,22.921848,angola-lng,,,,,2.2178
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2019,11.204077,angola-lng,,,,,1.084
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2020,9.304005,angola-lng,,,,,0.9002
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2021,30.851129,angola-lng,,,,,2.985
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2022,13.479646,angola-lng,,,,,1.3042
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2023,14.163423,angola-lng,,,,,1.3704
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2024,31.009581,angola-lng,,,,,3.0003
+s_2001,Angola LNG,Angola LNG,LNG,OFFSHORE,Small,-6.114608,12.3329,2025,24.850207,angola-lng,,,,,2.4043
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Medium,-6.422557,12.307762,2012,66.71629,bagre,134,10,10,persistent,6.455
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2013,18.349062,bagre,139,9,12,intermittent,1.7753
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2014,5.783347,bagre,93,2,12,sporadic,0.5596
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2015,0.0,bagre,95,0,12,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2016,0.0,bagre,129,0,11,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2017,0.0,bagre,121,0,12,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2018,0.0,bagre,119,0,12,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2019,0.0,bagre,118,0,12,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2020,0.0,bagre,120,0,12,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2021,0.0,bagre,172,0,12,undetected,0.0
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2022,0.52696,bagre,146,1,12,sporadic,0.051
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2023,4.312881,bagre,232,5,11,intermittent,0.4173
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2024,2.328814,bagre,338,5,12,intermittent,0.2253
+s_2189,Bagre,Etu Energias,OIL,OFFSHORE,Small,-6.422557,12.307762,2025,3.707102,bagre,308,8,12,intermittent,0.3587
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2012,59.631867,batuque,,,,,5.7696
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2013,94.683948,batuque,,,,,9.161
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2014,126.520987,batuque,,,,,12.2413
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2015,271.54464,batuque,,,,,26.2729
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2016,290.816017,batuque,,,,,28.1374
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2017,279.009497,batuque,,,,,26.9951
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2018,100.791002,batuque,,,,,9.7519
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Medium,-6.320486,11.279537,2019,72.579704,batuque,,,,,7.0223
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Small,-6.320486,11.279537,2020,19.839391,batuque,,,,,1.9195
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Small,-6.320486,11.279537,2021,29.19482,batuque,,,,,2.8247
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Small,-6.320486,11.279537,2022,50.532899,batuque,,,,,4.8892
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Small,-6.320486,11.279537,2023,25.016986,batuque,,,,,2.4205
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Small,-6.320486,11.279537,2024,37.706153,batuque,,,,,3.6482
+s_2186,Batuque,ExxonMobil,OIL,OFFSHORE,Small,-6.320486,11.279537,2025,48.638485,batuque,,,,,4.7059
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Medium,-5.489228,11.514337,2012,80.84954,benguela,121,10,10,persistent,7.8225
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2013,49.433382,benguela,168,12,12,persistent,4.7828
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2014,42.264674,benguela,148,12,12,persistent,4.0893
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2015,17.827116,benguela,111,11,12,persistent,1.7248
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2016,17.528954,benguela,155,12,12,persistent,1.696
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2017,23.823476,benguela,131,12,12,persistent,2.305
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2018,48.804695,benguela,111,12,12,persistent,4.722
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2019,27.366808,benguela,123,12,12,persistent,2.6478
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Medium,-5.489228,11.514337,2020,57.082065,benguela,109,12,12,persistent,5.5229
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2021,11.676139,benguela,192,12,12,persistent,1.1297
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2022,8.443931,benguela,169,12,12,persistent,0.817
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2023,2.944212,benguela,219,10,11,persistent,0.2849
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2024,15.668095,benguela,298,12,12,persistent,1.5159
+s_2100a,Benguela,Chevron,OIL,OFFSHORE,Small,-5.489228,11.514337,2025,4.421857,benguela,309,11,12,persistent,0.4278
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2012,38.348454,benguela,114,10,10,persistent,3.7103
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2013,21.474117,benguela,151,11,12,persistent,2.0777
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2014,12.373356,benguela,129,11,12,persistent,1.1972
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2015,3.185432,benguela,98,7,12,intermittent,0.3082
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2016,6.142274,benguela,150,10,12,persistent,0.5943
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2017,9.707366,benguela,124,10,12,persistent,0.9392
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2018,24.904897,benguela,119,12,12,persistent,2.4096
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2019,9.115694,benguela,127,8,12,intermittent,0.882
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2020,18.091538,benguela,112,8,12,intermittent,1.7504
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2021,3.977425,benguela,204,9,12,intermittent,0.3848
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2022,1.597847,benguela,174,8,12,intermittent,0.1546
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2023,0.965088,benguela,225,5,11,intermittent,0.0934
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2024,4.025422,benguela,309,11,12,persistent,0.3895
+s_2100b,Benguela,Chevron,OIL,OFFSHORE,Small,-5.487637,11.507286,2025,0.66932,benguela,320,8,12,intermittent,0.0648
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Small,-7.68293,11.762541,2012,44.611066,block-17-dalia-camelia,152,10,10,persistent,4.3163
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2013,58.378577,block-17-dalia-camelia,178,12,12,persistent,5.6483
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2014,56.383543,block-17-dalia-camelia,162,12,12,persistent,5.4553
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2015,123.021358,block-17-dalia-camelia,135,12,12,persistent,11.9027
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2016,140.288579,block-17-dalia-camelia,163,12,12,persistent,13.5734
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2017,75.232276,block-17-dalia-camelia,154,12,12,persistent,7.279
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2018,112.731254,block-17-dalia-camelia,147,12,12,persistent,10.9071
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2019,93.150042,block-17-dalia-camelia,111,12,12,persistent,9.0126
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2020,80.042853,block-17-dalia-camelia,117,12,12,persistent,7.7444
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Small,-7.68293,11.762541,2021,19.242941,block-17-dalia-camelia,173,12,12,persistent,1.8618
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Medium,-7.68293,11.762541,2022,52.927492,block-17-dalia-camelia,166,12,12,persistent,5.1209
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Small,-7.68293,11.762541,2023,14.998499,block-17-dalia-camelia,163,12,12,persistent,1.4512
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Small,-7.68293,11.762541,2024,13.251007,block-17-dalia-camelia,297,12,12,persistent,1.2821
+s_2134,Block 17 Dalia_Camelia,TotalEnergies,OIL,OFFSHORE,Small,-7.68293,11.762541,2025,8.888903,block-17-dalia-camelia,299,12,12,persistent,0.86
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2012,111.132744,bufalo-block-3-05,143,10,10,persistent,10.7525
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2013,89.113439,bufalo-block-3-05,166,12,12,persistent,8.622
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2014,56.846386,bufalo-block-3-05,124,7,12,intermittent,5.5001
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2015,0.054453,bufalo-block-3-05,84,1,12,sporadic,0.0053
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2016,91.201631,bufalo-block-3-05,147,11,12,persistent,8.8241
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2017,106.80999,bufalo-block-3-05,149,12,12,persistent,10.3342
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2018,51.327634,bufalo-block-3-05,145,11,12,persistent,4.9661
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2019,67.978278,bufalo-block-3-05,112,12,12,persistent,6.5771
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.118606,12.366026,2020,59.791751,bufalo-block-3-05,115,12,12,persistent,5.7851
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2021,4.773294,bufalo-block-3-05,183,6,12,intermittent,0.4618
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2022,31.270713,bufalo-block-3-05,132,11,12,persistent,3.0255
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2023,20.963264,bufalo-block-3-05,213,12,12,persistent,2.0283
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2024,32.436403,bufalo-block-3-05,329,12,12,persistent,3.1383
+s_2170,Bufalo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.118606,12.366026,2025,37.04867,bufalo-block-3-05,331,12,12,persistent,3.5846
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2012,0.0,cabaca-norte,,,,,0.0
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2013,0.0,cabaca-norte,,,,,0.0
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2014,0.0,cabaca-norte,,,,,0.0
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2015,0.0,cabaca-norte,,,,,0.0
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2016,0.0,cabaca-norte,,,,,0.0
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Medium,-6.070226,11.357927,2017,279.371709,cabaca-norte,,,,,27.0302
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2018,30.44075,cabaca-norte,,,,,2.9452
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2019,8.396023,cabaca-norte,,,,,0.8123
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2020,20.583908,cabaca-norte,,,,,1.9916
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2021,48.895066,cabaca-norte,,,,,4.7308
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2022,15.943387,cabaca-norte,,,,,1.5426
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2023,27.057279,cabaca-norte,,,,,2.6179
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Small,-6.070226,11.357927,2024,32.163456,cabaca-norte,,,,,3.1119
+s_2129,Cabaca Norte,Azule Energy,OIL,OFFSHORE,Medium,-6.070226,11.357927,2025,79.176077,cabaca-norte,,,,,7.6606
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2012,16.472304,cabeca-de-cobra,131,10,10,persistent,1.5938
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2013,14.384421,cabeca-de-cobra,153,12,12,persistent,1.3917
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2014,7.205544,cabeca-de-cobra,115,7,12,intermittent,0.6972
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2015,0.272267,cabeca-de-cobra,123,4,12,intermittent,0.0263
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2016,8.378959,cabeca-de-cobra,156,12,12,persistent,0.8107
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2017,4.252397,cabeca-de-cobra,141,11,12,persistent,0.4114
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2018,2.520834,cabeca-de-cobra,134,9,12,intermittent,0.2439
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2019,2.142234,cabeca-de-cobra,134,11,12,persistent,0.2073
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2020,3.822855,cabeca-de-cobra,136,11,11,persistent,0.3699
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2021,3.140526,cabeca-de-cobra,221,10,11,persistent,0.3039
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2022,2.067511,cabeca-de-cobra,227,11,12,persistent,0.2
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2023,1.316433,cabeca-de-cobra,195,8,12,intermittent,0.1274
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2024,0.334219,cabeca-de-cobra,299,6,12,intermittent,0.0323
+s_2078,Cabeca De Cobra,Etu Energias,OIL,ONSHORE,Small,-6.485278,12.489284,2025,0.373573,cabeca-de-cobra,298,5,12,intermittent,0.0361
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2012,0.0,canela,136,0,10,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2013,0.0,canela,167,0,12,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2014,0.0,canela,151,0,12,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2015,0.0,canela,113,0,12,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2016,0.0,canela,143,0,12,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2017,0.0,canela,131,0,12,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2018,0.0,canela,139,0,12,undetected,0.0
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Medium,-7.364324,11.37502,2019,65.994442,canela,126,9,12,intermittent,6.3852
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Medium,-7.364324,11.37502,2020,71.087467,canela,135,11,11,persistent,6.878
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2021,41.044285,canela,170,12,12,persistent,3.9712
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2022,14.792196,canela,165,12,12,persistent,1.4312
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2023,32.882783,canela,171,12,12,persistent,3.1815
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2024,21.026666,canela,301,12,12,persistent,2.0344
+s_2166a,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.364324,11.37502,2025,24.424422,canela,305,12,12,persistent,2.3631
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2012,0.0,canela,136,0,10,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2013,0.0,canela,167,0,12,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2014,0.0,canela,151,0,12,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2015,0.0,canela,113,0,12,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2016,0.0,canela,143,0,12,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2017,0.0,canela,131,0,12,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2018,0.0,canela,139,0,12,undetected,0.0
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2019,22.827482,canela,133,9,12,intermittent,2.2086
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2020,25.008656,canela,124,11,11,persistent,2.4197
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2021,7.970305,canela,170,11,12,persistent,0.7712
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2022,4.097685,canela,170,10,12,persistent,0.3965
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2023,6.407658,canela,182,12,12,persistent,0.62
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2024,5.435841,canela,318,12,12,persistent,0.5259
+s_2166b,Canela,TotalEnergies,OIL,OFFSHORE,Small,-7.362549,11.367816,2025,8.248638,canela,310,12,12,persistent,0.7981
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2012,0.125212,castanha,96,1,9,sporadic,0.0121
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2013,6.016236,castanha,114,4,12,intermittent,0.5821
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2014,28.626393,castanha,113,12,12,persistent,2.7697
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2015,7.625991,castanha,105,12,12,persistent,0.7378
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2016,9.421617,castanha,135,12,12,persistent,0.9116
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2017,4.12271,castanha,129,12,12,persistent,0.3989
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2018,4.703094,castanha,123,12,12,persistent,0.455
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2019,1.178604,castanha,113,9,10,persistent,0.114
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2020,2.992579,castanha,130,10,11,persistent,0.2895
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2021,2.985565,castanha,205,12,12,persistent,0.2889
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2022,2.072187,castanha,207,10,12,persistent,0.2005
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2023,0.594844,castanha,147,8,12,intermittent,0.0576
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2024,0.433244,castanha,227,6,12,intermittent,0.0419
+s_2071,Castanha,ACREP,OIL,ONSHORE,Small,-5.592265,12.265381,2025,0.059164,castanha,227,5,12,intermittent,0.0057
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2012,0.0,castanha,96,0,10,undetected,0.0
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2013,0.0,castanha,102,0,11,undetected,0.0
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2014,11.331577,castanha,104,5,11,intermittent,1.0964
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2015,12.774769,castanha,119,4,12,intermittent,1.236
+s_2200,Castanha,ACREP,OIL,ONSHORE,Medium,-5.678411,12.267009,2016,60.709493,castanha,178,9,12,intermittent,5.8739
+s_2200,Castanha,ACREP,OIL,ONSHORE,Medium,-5.678411,12.267009,2017,62.186913,castanha,172,9,12,intermittent,6.0168
+s_2200,Castanha,ACREP,OIL,ONSHORE,Medium,-5.678411,12.267009,2018,67.641631,castanha,147,12,12,persistent,6.5446
+s_2200,Castanha,ACREP,OIL,ONSHORE,Medium,-5.678411,12.267009,2019,60.652412,castanha,152,12,12,persistent,5.8683
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2020,2.7325,castanha,133,5,12,intermittent,0.2644
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2021,0.0,castanha,235,0,12,undetected,0.0
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2022,0.0,castanha,200,0,12,undetected,0.0
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2023,0.0,castanha,168,0,12,undetected,0.0
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2024,0.0,castanha,264,0,12,undetected,0.0
+s_2200,Castanha,ACREP,OIL,ONSHORE,Small,-5.678411,12.267009,2025,0.0,castanha,267,0,12,undetected,0.0
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Small,-6.140587,11.031852,2012,0.0,cinguvu,,,,,0.0
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Small,-6.140587,11.031852,2013,0.0,cinguvu,,,,,0.0
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Small,-6.140587,11.031852,2014,26.510417,cinguvu,,,,,2.565
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2015,291.665667,cinguvu,,,,,28.2197
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2016,233.947817,cinguvu,,,,,22.6353
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2017,62.610542,cinguvu,,,,,6.0578
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2018,182.369814,cinguvu,,,,,17.6449
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2019,213.831811,cinguvu,,,,,20.689
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2020,141.889034,cinguvu,,,,,13.7282
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2021,257.690873,cinguvu,,,,,24.9325
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Small,-6.140587,11.031852,2022,37.256,cinguvu,,,,,3.6046
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2023,166.443797,cinguvu,,,,,16.104
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2024,161.958234,cinguvu,,,,,15.67
+s_2193,Cinguvu,Azule Energy,OIL,OFFSHORE,Medium,-6.140587,11.031852,2025,263.914096,cinguvu,,,,,25.5346
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2012,31.922672,cobo-block-3-05,121,10,10,persistent,3.0886
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2013,21.90521,cobo-block-3-05,163,12,12,persistent,2.1194
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2014,26.536531,cobo-block-3-05,130,12,12,persistent,2.5675
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2015,40.32637,cobo-block-3-05,117,12,12,persistent,3.9017
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2016,24.158089,cobo-block-3-05,148,12,12,persistent,2.3374
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2017,41.719985,cobo-block-3-05,143,12,12,persistent,4.0366
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2018,48.842456,cobo-block-3-05,128,12,12,persistent,4.7257
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2019,16.95293,cobo-block-3-05,107,7,12,intermittent,1.6403
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2020,33.995973,cobo-block-3-05,101,12,12,persistent,3.2892
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2021,17.623784,cobo-block-3-05,174,6,12,intermittent,1.7052
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2022,1.241517,cobo-block-3-05,174,2,12,sporadic,0.1201
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2023,17.040857,cobo-block-3-05,212,9,12,intermittent,1.6488
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2024,28.875527,cobo-block-3-05,335,12,12,persistent,2.7938
+s_2168,Cobo (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.204461,12.388173,2025,5.06439,cobo-block-3-05,350,11,12,persistent,0.49
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2012,0.0,cravo,130,0,10,undetected,0.0
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2013,0.0,cravo,170,0,12,undetected,0.0
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2014,467.330354,cravo,179,7,12,intermittent,45.2158
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2015,280.879684,cravo,133,10,12,persistent,27.1761
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2016,314.214033,cravo,183,11,12,persistent,30.4013
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2017,202.63322,cravo,156,10,12,persistent,19.6055
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2018,199.036799,cravo,157,12,12,persistent,19.2575
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2019,94.57917,cravo,137,11,12,persistent,9.1509
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2020,33.799335,cravo,125,9,12,intermittent,3.2702
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2021,46.665879,cravo,202,8,12,intermittent,4.5151
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2022,14.5634,cravo,182,8,12,intermittent,1.4091
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Medium,-7.461012,11.568208,2023,54.680465,cravo,188,4,12,intermittent,5.2905
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2024,28.358291,cravo,331,9,12,intermittent,2.7438
+s_2197,Cravo,TotalEnergies,OIL,OFFSHORE,Small,-7.461012,11.568208,2025,31.122391,cravo,336,9,12,intermittent,3.0112
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2012,0.0,gengibre,137,0,10,undetected,0.0
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2013,0.0,gengibre,159,0,12,undetected,0.0
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2014,0.0,gengibre,143,0,12,undetected,0.0
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2015,0.0,gengibre,117,0,12,undetected,0.0
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2016,0.0,gengibre,145,0,12,undetected,0.0
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2017,0.0,gengibre,136,0,12,undetected,0.0
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Medium,-7.236166,11.285879,2018,189.48121,gengibre,162,6,12,intermittent,18.333
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Medium,-7.236166,11.285879,2019,58.139815,gengibre,125,12,12,persistent,5.6252
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Medium,-7.236166,11.285879,2020,55.543292,gengibre,130,11,11,persistent,5.374
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2021,32.264251,gengibre,171,12,12,persistent,3.1217
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2022,29.588353,gengibre,186,12,12,persistent,2.8628
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2023,18.926708,gengibre,199,12,12,persistent,1.8312
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2024,25.472335,gengibre,322,12,12,persistent,2.4645
+s_2160,Gengibre,TotalEnergies,OIL,OFFSHORE,Small,-7.236166,11.285879,2025,17.004002,gengibre,302,11,12,persistent,1.6452
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2012,186.425379,girassol,164,10,10,persistent,18.0373
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2013,166.907973,girassol,201,12,12,persistent,16.1489
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2014,105.174263,girassol,181,12,12,persistent,10.176
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2015,170.766115,girassol,146,12,12,persistent,16.5222
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2016,353.45163,girassol,199,12,12,persistent,34.1977
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2017,316.869348,girassol,169,12,12,persistent,30.6582
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2018,224.698902,girassol,154,12,12,persistent,21.7404
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2019,107.512752,girassol,125,11,12,persistent,10.4022
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2020,60.420531,girassol,128,12,12,persistent,5.8459
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2021,83.198842,girassol,173,12,12,persistent,8.0498
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2022,207.932,girassol,174,12,12,persistent,20.1181
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Small,-7.650078,11.680484,2023,17.796115,girassol,163,12,12,persistent,1.7218
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Small,-7.650078,11.680484,2024,16.345678,girassol,298,12,12,persistent,1.5815
+s_2175,Girassol,TotalEnergies,OIL,OFFSHORE,Medium,-7.650078,11.680484,2025,55.755579,girassol,313,11,12,persistent,5.3945
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.31865,11.052772,2012,40.410551,hungo,,,,,3.9099
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2013,111.145414,hungo,,,,,10.7537
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2014,156.412409,hungo,,,,,15.1334
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2015,381.848418,hungo,,,,,36.9451
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2016,434.34651,hungo,,,,,42.0245
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2017,90.120945,hungo,,,,,8.7195
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2018,65.666536,hungo,,,,,6.3535
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2019,87.586134,hungo,,,,,8.4743
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2020,57.289645,hungo,,,,,5.543
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.31865,11.052772,2021,50.843135,hungo,,,,,4.9192
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2022,74.460834,hungo,,,,,7.2043
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.31865,11.052772,2023,83.468485,hungo,,,,,8.0759
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.31865,11.052772,2024,49.121719,hungo,,,,,4.7527
+s_2029,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.31865,11.052772,2025,31.44141,hungo,,,,,3.0421
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2012,16.70933,hungo,,,,,1.6167
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2013,29.552908,hungo,,,,,2.8593
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.316671,11.045787,2014,61.790385,hungo,,,,,5.9784
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.316671,11.045787,2015,159.258992,hungo,,,,,15.4089
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Medium,-6.316671,11.045787,2016,165.682091,hungo,,,,,16.0303
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2017,34.625982,hungo,,,,,3.3502
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2018,14.072997,hungo,,,,,1.3616
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2019,24.481526,hungo,,,,,2.3687
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2020,16.732985,hungo,,,,,1.619
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2021,16.231482,hungo,,,,,1.5705
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2022,19.590013,hungo,,,,,1.8954
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2023,15.715023,hungo,,,,,1.5205
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2024,17.38819,hungo,,,,,1.6824
+s_2222,Hungo,ExxonMobil,OIL,OFFSHORE,Small,-6.316671,11.045787,2025,8.955961,hungo,,,,,0.8665
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2012,72.879501,impala-se-block-3-05,131,10,10,persistent,7.0513
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2013,71.892042,impala-se-block-3-05,172,12,12,persistent,6.9558
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2014,94.273294,impala-se-block-3-05,146,12,12,persistent,9.1213
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2015,83.015695,impala-se-block-3-05,130,12,12,persistent,8.0321
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2016,97.677234,impala-se-block-3-05,167,12,12,persistent,9.4506
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2017,103.255504,impala-se-block-3-05,146,12,12,persistent,9.9903
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2018,97.603955,impala-se-block-3-05,135,12,12,persistent,9.4435
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2019,98.844301,impala-se-block-3-05,128,12,12,persistent,9.5635
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2020,94.10689,impala-se-block-3-05,113,11,11,persistent,9.1052
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2021,93.696427,impala-se-block-3-05,167,11,12,persistent,9.0655
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2022,112.461927,impala-se-block-3-05,138,12,12,persistent,10.8811
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2023,69.161273,impala-se-block-3-05,213,12,12,persistent,6.6916
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2024,74.085139,impala-se-block-3-05,337,12,12,persistent,7.168
+s_2185,Impala SE (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.066318,12.41051,2025,65.965148,impala-se-block-3-05,334,12,12,persistent,6.3824
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2012,14.21266,kambala,118,10,10,persistent,1.3751
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2013,9.446214,kambala,132,12,12,persistent,0.914
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2014,13.703276,kambala,93,9,11,persistent,1.3258
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2015,28.817701,kambala,113,12,12,persistent,2.7882
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2016,5.220424,kambala,126,12,12,persistent,0.5051
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2017,2.945425,kambala,113,12,12,persistent,0.285
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2018,3.660458,kambala,113,11,12,persistent,0.3542
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2019,2.121314,kambala,99,7,12,intermittent,0.2052
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2020,0.020502,kambala,95,1,11,sporadic,0.002
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2021,0.0,kambala,196,0,12,undetected,0.0
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2022,0.0,kambala,143,0,12,undetected,0.0
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2023,0.0,kambala,185,0,12,undetected,0.0
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2024,0.0,kambala,303,0,12,undetected,0.0
+s_2124,Kambala,Chevron,OIL,OFFSHORE,Small,-5.737209,12.081375,2025,0.0,kambala,286,0,12,undetected,0.0
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2012,32.287751,kissanje,,,,,3.124
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2013,38.359455,kissanje,,,,,3.7114
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2014,83.120037,kissanje,,,,,8.0421
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2015,407.246971,kissanje,,,,,39.4025
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2016,369.451099,kissanje,,,,,35.7457
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2017,76.110639,kissanje,,,,,7.364
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2018,60.995679,kissanje,,,,,5.9015
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2019,179.320137,kissanje,,,,,17.3498
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.350499,11.152447,2020,106.246085,kissanje,,,,,10.2797
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2021,39.369656,kissanje,,,,,3.8091
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2022,28.29785,kissanje,,,,,2.7379
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2023,34.482562,kissanje,,,,,3.3363
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2024,22.481061,kissanje,,,,,2.1751
+s_2014,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.350499,11.152447,2025,22.673246,kissanje,,,,,2.1937
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2012,12.405342,kissanje,,,,,1.2003
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2013,18.246836,kissanje,,,,,1.7654
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2014,34.822241,kissanje,,,,,3.3692
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.348683,11.145874,2015,143.558891,kissanje,,,,,13.8898
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Medium,-6.348683,11.145874,2016,132.227186,kissanje,,,,,12.7934
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2017,27.310925,kissanje,,,,,2.6424
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2018,18.380819,kissanje,,,,,1.7784
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2019,41.372834,kissanje,,,,,4.003
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2020,26.75003,kissanje,,,,,2.5882
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2021,13.874352,kissanje,,,,,1.3424
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2022,11.751281,kissanje,,,,,1.137
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2023,17.861983,kissanje,,,,,1.7282
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2024,6.077294,kissanje,,,,,0.588
+s_2207,Kissanje,ExxonMobil,OIL,OFFSHORE,Small,-6.348683,11.145874,2025,6.28463,kissanje,,,,,0.6081
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2012,9.394335,kokongo,123,10,10,persistent,0.9089
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2013,10.412375,kokongo,138,12,12,persistent,1.0074
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2014,7.205067,kokongo,112,12,12,persistent,0.6971
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2015,13.906025,kokongo,117,12,12,persistent,1.3455
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2016,8.597155,kokongo,132,12,12,persistent,0.8318
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2017,5.430759,kokongo,123,12,12,persistent,0.5254
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2018,5.99109,kokongo,109,12,12,persistent,0.5797
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2019,1.930217,kokongo,102,11,12,persistent,0.1868
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2020,1.508682,kokongo,107,11,11,persistent,0.146
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2021,1.266222,kokongo,197,11,12,persistent,0.1225
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2022,1.443192,kokongo,165,10,12,persistent,0.1396
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2023,1.606376,kokongo,210,11,11,persistent,0.1554
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2024,1.921087,kokongo,312,12,12,persistent,0.1859
+s_1992,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.603253,11.705368,2025,1.054284,kokongo,299,12,12,persistent,0.102
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2012,3.873556,kokongo,114,9,10,persistent,0.3748
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2013,12.647696,kokongo,139,12,12,persistent,1.2237
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2014,3.620995,kokongo,111,10,12,persistent,0.3503
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2015,40.689642,kokongo,113,11,12,persistent,3.9369
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2016,7.279399,kokongo,138,11,12,persistent,0.7043
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2017,5.067789,kokongo,122,12,12,persistent,0.4903
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2018,5.767731,kokongo,115,12,12,persistent,0.558
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2019,3.967561,kokongo,113,10,12,persistent,0.3839
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2020,1.130147,kokongo,111,10,12,persistent,0.1093
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2021,1.689025,kokongo,194,12,12,persistent,0.1634
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2022,0.784626,kokongo,171,11,12,persistent,0.0759
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2023,1.09,kokongo,216,11,12,persistent,0.1055
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2024,1.641207,kokongo,309,11,12,persistent,0.1588
+s_1999,Kokongo,Chevron,OIL,OFFSHORE,Small,-5.602747,11.710828,2025,0.329541,kokongo,303,11,12,persistent,0.0319
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2012,20.264247,kuito,117,10,10,persistent,1.9606
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2013,29.390776,kuito,139,12,12,persistent,2.8437
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2014,0.0,kuito,107,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2015,0.0,kuito,99,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2016,0.0,kuito,144,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2017,0.0,kuito,130,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2018,0.031283,kuito,112,1,12,sporadic,0.003
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2019,0.027046,kuito,122,1,12,sporadic,0.0026
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2020,0.0,kuito,115,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2021,0.0,kuito,203,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2022,0.0,kuito,175,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2023,0.0,kuito,221,0,11,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2024,0.0,kuito,308,0,12,undetected,0.0
+s_2198,Kuito,Chevron,OIL,OFFSHORE,Small,-5.459825,11.523018,2025,0.0,kuito,322,0,12,undetected,0.0
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Medium,-5.426497,12.001443,2012,80.295614,kungulo,104,10,10,persistent,7.7689
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2013,48.654033,kungulo,139,12,12,persistent,4.7074
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Medium,-5.426497,12.001443,2014,93.940633,kungulo,118,12,12,persistent,9.0891
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2015,35.314409,kungulo,106,12,12,persistent,3.4168
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Medium,-5.426497,12.001443,2016,73.916938,kungulo,126,12,12,persistent,7.1517
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2017,31.458221,kungulo,122,12,12,persistent,3.0437
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2018,27.807646,kungulo,103,12,12,persistent,2.6905
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2019,15.654504,kungulo,118,11,12,persistent,1.5146
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2020,13.60329,kungulo,94,11,11,persistent,1.3162
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2021,7.028927,kungulo,153,12,12,persistent,0.6801
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2022,12.745034,kungulo,116,10,12,persistent,1.2331
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2023,18.208523,kungulo,177,11,11,persistent,1.7617
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2024,28.261105,kungulo,267,12,12,persistent,2.7344
+m_29,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.426497,12.001443,2025,8.313102,kungulo,249,12,12,persistent,0.8043
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2012,32.030502,kungulo,99,9,10,persistent,3.0991
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2013,33.153269,kungulo,127,12,12,persistent,3.2077
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2014,17.549258,kungulo,99,12,12,persistent,1.698
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2015,9.767151,kungulo,91,12,12,persistent,0.945
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2016,16.654431,kungulo,115,12,12,persistent,1.6114
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2017,14.958699,kungulo,109,10,12,persistent,1.4473
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2018,2.491245,kungulo,108,7,12,intermittent,0.241
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2019,6.008636,kungulo,103,6,12,intermittent,0.5814
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2020,0.784562,kungulo,88,2,11,sporadic,0.0759
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2021,0.113418,kungulo,169,2,12,sporadic,0.011
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2022,0.752285,kungulo,133,4,12,intermittent,0.0728
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2023,0.491708,kungulo,202,8,12,intermittent,0.0476
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2024,1.290349,kungulo,277,7,12,intermittent,0.1248
+s_2206,Kungulo,Chevron,OIL,OFFSHORE,Small,-5.414967,11.990795,2025,0.08853,kungulo,285,5,12,intermittent,0.0086
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2012,44.969071,landana,117,9,10,persistent,4.3509
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2013,32.90061,landana,150,12,12,persistent,3.1832
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2014,24.962216,landana,123,11,12,persistent,2.4152
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2015,51.471324,landana,116,10,12,persistent,4.98
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2016,20.611768,landana,151,11,12,persistent,1.9943
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2017,17.656763,landana,136,10,12,persistent,1.7084
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2018,8.130558,landana,127,11,12,persistent,0.7867
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2019,10.377339,landana,129,11,12,persistent,1.004
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2020,22.730743,landana,113,9,11,persistent,2.1993
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2021,12.742734,landana,200,11,12,persistent,1.2329
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2022,3.644382,landana,173,12,12,persistent,0.3526
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2023,6.112116,landana,208,10,11,persistent,0.5914
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2024,2.687027,landana,316,10,12,persistent,0.26
+s_2070,Landana,Chevron,OIL,OFFSHORE,Small,-5.653505,11.447896,2025,12.703782,landana,319,12,12,persistent,1.2291
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2012,0.026027,lomba,102,1,10,sporadic,0.0025
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2013,0.079964,lomba,128,3,12,intermittent,0.0077
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2014,0.048718,lomba,99,1,12,sporadic,0.0047
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2015,0.0,lomba,97,0,12,undetected,0.0
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2016,0.0,lomba,128,0,12,undetected,0.0
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2017,0.0,lomba,119,0,12,undetected,0.0
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2018,0.084572,lomba,106,5,11,intermittent,0.0082
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2019,0.55586,lomba,105,6,12,intermittent,0.0538
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2020,1.348958,lomba,109,8,11,intermittent,0.1305
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2021,0.069868,lomba,196,4,12,intermittent,0.0068
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2022,0.308917,lomba,169,7,12,intermittent,0.0299
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2023,0.017386,lomba,213,3,12,intermittent,0.0017
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2024,0.006872,lomba,295,2,12,sporadic,0.0007
+s_2123,Lomba,Chevron,OIL,OFFSHORE,Small,-5.347738,11.623154,2025,0.02114,lomba,330,1,12,sporadic,0.002
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Large,-6.856981,12.393284,2012,570.972123,lombo-east,141,10,10,persistent,55.2435
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2013,0.0,lombo-east,127,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2014,0.0,lombo-east,97,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2015,0.0,lombo-east,89,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2016,0.0,lombo-east,129,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2017,0.0,lombo-east,128,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2018,0.0,lombo-east,119,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2019,0.0,lombo-east,105,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Small,-6.856981,12.393284,2020,0.0,lombo-east,116,0,12,undetected,0.0
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Medium,-6.856981,12.393284,2021,86.929415,lombo-east,174,6,12,intermittent,8.4107
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Medium,-6.856981,12.393284,2022,102.556091,lombo-east,146,11,12,persistent,9.9227
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Large,-6.856981,12.393284,2023,536.139572,lombo-east,202,11,11,persistent,51.8733
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Large,-6.856981,12.393284,2024,843.781419,lombo-east,293,12,12,persistent,81.6387
+s_2190,Lombo East,Etu Energias,OIL,OFFSHORE,Large,-6.856981,12.393284,2025,862.02265,lombo-east,285,12,12,persistent,83.4036
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2012,1.395329,lumueno,110,10,10,persistent,0.135
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2013,0.868893,lumueno,132,11,12,persistent,0.0841
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2014,0.783497,lumueno,117,5,12,intermittent,0.0758
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2015,0.371912,lumueno,120,3,12,intermittent,0.036
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2016,1.41343,lumueno,146,12,12,persistent,0.1368
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2017,0.612283,lumueno,144,11,12,persistent,0.0592
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2018,0.692752,lumueno,118,8,12,intermittent,0.067
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2019,0.342713,lumueno,129,11,12,persistent,0.0332
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2020,0.436644,lumueno,138,9,12,intermittent,0.0422
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2021,0.303439,lumueno,224,10,12,persistent,0.0294
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2022,0.477344,lumueno,206,11,12,persistent,0.0462
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2023,0.089623,lumueno,200,6,12,intermittent,0.0087
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2024,0.25378,lumueno,293,8,12,intermittent,0.0246
+s_2003,Lumueno,Etu Energias,OIL,ONSHORE,Small,-6.237516,12.442842,2025,0.114121,lumueno,267,7,12,intermittent,0.011
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2012,0.0,mafumeira-sul,101,0,10,undetected,0.0
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2013,0.0,mafumeira-sul,115,0,12,undetected,0.0
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2014,0.0,mafumeira-sul,96,0,12,undetected,0.0
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2015,0.0,mafumeira-sul,94,0,12,undetected,0.0
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2016,0.0,mafumeira-sul,110,0,12,undetected,0.0
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Medium,-5.675407,11.927217,2017,322.246762,mafumeira-sul,125,11,12,persistent,31.1785
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2018,14.856117,mafumeira-sul,104,11,12,persistent,1.4374
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2019,32.20622,mafumeira-sul,114,11,12,persistent,3.1161
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2020,18.801583,mafumeira-sul,89,11,11,persistent,1.8191
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2021,1.11038,mafumeira-sul,194,10,12,persistent,0.1074
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2022,3.335232,mafumeira-sul,143,11,11,persistent,0.3227
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2023,1.742906,mafumeira-sul,205,11,12,persistent,0.1686
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2024,15.235117,mafumeira-sul,300,12,12,persistent,1.474
+s_2091,Mafumeira Sul,Chevron,OIL,OFFSHORE,Small,-5.675407,11.927217,2025,10.121152,mafumeira-sul,291,12,12,persistent,0.9793
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2012,40.642107,malongo-north,106,10,10,persistent,3.9323
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2013,36.699871,malongo-north,127,12,12,persistent,3.5508
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2014,40.986913,malongo-north,98,12,12,persistent,3.9656
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2015,43.950707,malongo-north,94,12,12,persistent,4.2524
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Medium,-5.352553,12.077795,2016,71.083039,malongo-north,130,12,12,persistent,6.8775
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Medium,-5.352553,12.077795,2017,65.733861,malongo-north,126,12,12,persistent,6.36
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2018,44.211102,malongo-north,91,12,12,persistent,4.2776
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2019,17.17294,malongo-north,99,12,12,persistent,1.6615
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2020,10.188117,malongo-north,81,9,11,persistent,0.9857
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2021,23.745132,malongo-north,121,11,11,persistent,2.2974
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2022,45.891663,malongo-north,107,12,12,persistent,4.4402
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2023,17.657327,malongo-north,171,11,11,persistent,1.7084
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2024,13.53488,malongo-north,254,12,12,persistent,1.3095
+s_2048,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352553,12.077795,2025,18.025497,malongo-north,216,12,12,persistent,1.744
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2012,7.910821,malongo-north,98,10,10,persistent,0.7654
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2013,10.156865,malongo-north,123,12,12,persistent,0.9827
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2014,13.918194,malongo-north,88,12,12,persistent,1.3466
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2015,12.28893,malongo-north,88,11,12,persistent,1.189
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2016,0.293088,malongo-north,99,3,11,intermittent,0.0284
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2017,0.13701,malongo-north,94,1,12,sporadic,0.0133
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2018,0.030847,malongo-north,98,2,12,sporadic,0.003
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2019,0.0,malongo-north,99,0,12,undetected,0.0
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2020,0.095758,malongo-north,86,1,10,sporadic,0.0093
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2021,0.0,malongo-north,140,0,12,undetected,0.0
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2022,0.0,malongo-north,125,0,12,undetected,0.0
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2023,0.0,malongo-north,143,0,11,undetected,0.0
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2024,0.0,malongo-north,245,0,12,undetected,0.0
+s_2147,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.368584,12.099144,2025,0.013942,malongo-north,242,1,12,sporadic,0.0013
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2012,24.820007,malongo-north,107,10,10,persistent,2.4014
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2013,24.02148,malongo-north,118,12,12,persistent,2.3242
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2014,21.7606,malongo-north,97,12,12,persistent,2.1054
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2015,22.750157,malongo-north,85,11,12,persistent,2.2012
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2016,28.568217,malongo-north,121,11,12,persistent,2.7641
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2017,31.363541,malongo-north,115,12,12,persistent,3.0345
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2018,23.725053,malongo-north,93,12,12,persistent,2.2955
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2019,7.37183,malongo-north,96,11,12,persistent,0.7132
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2020,1.288804,malongo-north,84,7,10,intermittent,0.1247
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2021,3.136898,malongo-north,142,9,12,intermittent,0.3035
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2022,6.949356,malongo-north,117,11,12,persistent,0.6724
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2023,2.327239,malongo-north,192,7,12,intermittent,0.2252
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2024,1.872166,malongo-north,264,10,12,persistent,0.1811
+s_2216,Malongo North,Chevron,OIL,OFFSHORE,Small,-5.352169,12.070463,2025,3.619755,malongo-north,244,10,12,persistent,0.3502
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2012,0.841007,malongo-south,97,6,10,intermittent,0.0814
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2013,0.52858,malongo-south,100,5,12,intermittent,0.0511
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2014,1.935143,malongo-south,81,6,11,intermittent,0.1872
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2015,1.111742,malongo-south,105,11,12,persistent,0.1076
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2016,1.610392,malongo-south,153,11,12,persistent,0.1558
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2017,2.810392,malongo-south,137,12,12,persistent,0.2719
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2018,2.792629,malongo-south,122,12,12,persistent,0.2702
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2019,1.738004,malongo-south,122,11,12,persistent,0.1682
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2020,2.023568,malongo-south,121,10,11,persistent,0.1958
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2021,3.100482,malongo-south,172,10,12,persistent,0.3
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2022,3.836788,malongo-south,152,12,12,persistent,0.3712
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2023,3.190497,malongo-south,125,9,12,intermittent,0.3087
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2024,4.3409,malongo-south,179,10,12,persistent,0.42
+s_2047,Malongo South,Chevron,OIL,ONSHORE,Small,-5.38772,12.195169,2025,2.648249,malongo-south,163,11,12,persistent,0.2562
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2012,1.883374,malongo-south,103,2,10,intermittent,0.1822
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2013,0.335998,malongo-south,106,2,12,sporadic,0.0325
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2014,2.824421,malongo-south,74,3,12,intermittent,0.2733
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2015,1.822625,malongo-south,107,4,12,intermittent,0.1763
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2016,0.356827,malongo-south,149,3,12,intermittent,0.0345
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2017,4.454235,malongo-south,133,6,12,intermittent,0.431
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2018,2.139325,malongo-south,117,2,12,sporadic,0.207
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2019,2.047013,malongo-south,117,5,12,intermittent,0.1981
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2020,0.095304,malongo-south,113,2,11,sporadic,0.0092
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2021,3.334102,malongo-south,184,11,12,persistent,0.3226
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2022,7.421938,malongo-south,167,7,12,intermittent,0.7181
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2023,1.250984,malongo-south,153,4,11,intermittent,0.121
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2024,1.593324,malongo-south,227,6,12,intermittent,0.1542
+s_2106,Malongo South,Chevron,OIL,ONSHORE,Small,-5.392819,12.209718,2025,0.911397,malongo-south,234,2,12,sporadic,0.0882
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2012,11.156749,malongo-south,98,10,10,persistent,1.0795
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2013,10.927006,malongo-south,114,12,12,persistent,1.0572
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2014,11.357925,malongo-south,79,12,12,persistent,1.0989
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2015,20.048058,malongo-south,94,12,12,persistent,1.9397
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2016,27.137128,malongo-south,131,12,12,persistent,2.6256
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2017,21.117606,malongo-south,117,12,12,persistent,2.0432
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2018,30.142944,malongo-south,93,12,12,persistent,2.9164
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2019,18.835625,malongo-south,99,8,12,intermittent,1.8224
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2020,0.0,malongo-south,85,0,10,undetected,0.0
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2021,0.0,malongo-south,144,0,12,undetected,0.0
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2022,0.0,malongo-south,126,0,12,undetected,0.0
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2023,0.0,malongo-south,151,0,12,undetected,0.0
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2024,0.0,malongo-south,243,0,12,undetected,0.0
+s_2143,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.393414,12.152192,2025,0.0,malongo-south,257,0,12,undetected,0.0
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2012,6.197229,malongo-south,93,10,10,persistent,0.5996
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2013,25.010756,malongo-south,124,12,12,persistent,2.4199
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2014,18.331067,malongo-south,94,12,12,persistent,1.7736
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2015,12.38534,malongo-south,92,12,12,persistent,1.1983
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2016,16.050927,malongo-south,114,12,12,persistent,1.553
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2017,16.740266,malongo-south,113,12,12,persistent,1.6197
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2018,21.112969,malongo-south,93,12,12,persistent,2.0428
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2019,10.615096,malongo-south,92,7,12,intermittent,1.027
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2020,0.0,malongo-south,86,0,10,undetected,0.0
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2021,0.0,malongo-south,150,0,12,undetected,0.0
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2022,0.0,malongo-south,125,0,12,undetected,0.0
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2023,0.0,malongo-south,152,0,11,undetected,0.0
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2024,0.0,malongo-south,252,0,12,undetected,0.0
+s_2153,Malongo South,Chevron,OIL,OFFSHORE,Small,-5.424033,12.167564,2025,0.0,malongo-south,249,0,12,undetected,0.0
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2012,33.502775,malongo-west,98,10,10,persistent,3.2415
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Medium,-5.417682,12.03948,2013,64.240063,malongo-west,136,12,12,persistent,6.2154
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2014,31.227488,malongo-west,108,12,12,persistent,3.0214
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2015,29.968865,malongo-west,98,12,12,persistent,2.8996
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2016,40.24615,malongo-west,134,12,12,persistent,3.894
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Medium,-5.417682,12.03948,2017,85.227347,malongo-west,133,12,12,persistent,8.246
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2018,17.032977,malongo-west,106,12,12,persistent,1.648
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2019,8.472862,malongo-west,101,12,12,persistent,0.8198
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2020,5.135584,malongo-west,86,9,11,persistent,0.4969
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2021,5.894426,malongo-west,140,10,12,persistent,0.5703
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2022,5.335251,malongo-west,111,9,11,persistent,0.5162
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2023,7.240123,malongo-west,194,11,11,persistent,0.7005
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2024,4.458955,malongo-west,262,12,12,persistent,0.4314
+s_2030,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.417682,12.03948,2025,4.708206,malongo-west,252,12,12,persistent,0.4555
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2012,8.898839,malongo-west,92,10,10,persistent,0.861
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2013,14.007912,malongo-west,115,9,12,intermittent,1.3553
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2014,8.09885,malongo-west,85,10,12,persistent,0.7836
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2015,16.584523,malongo-west,98,12,12,persistent,1.6046
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2016,2.645847,malongo-west,112,10,12,persistent,0.256
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2017,36.043232,malongo-west,119,12,12,persistent,3.4873
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2018,6.500507,malongo-west,106,10,12,persistent,0.6289
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2019,3.462413,malongo-west,95,11,12,persistent,0.335
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2020,3.242062,malongo-west,92,8,11,intermittent,0.3137
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2021,9.283883,malongo-west,152,11,12,persistent,0.8982
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2022,12.881291,malongo-west,120,12,12,persistent,1.2463
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2023,4.368924,malongo-west,196,10,12,persistent,0.4227
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2024,3.706029,malongo-west,262,11,12,persistent,0.3586
+s_2087,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.4861,12.066186,2025,2.590345,malongo-west,261,11,12,persistent,0.2506
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2012,9.658104,malongo-west,95,8,10,persistent,0.9345
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2013,16.319307,malongo-west,120,11,12,persistent,1.5789
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2014,39.006564,malongo-west,99,10,12,persistent,3.774
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2015,13.434028,malongo-west,82,10,12,persistent,1.2998
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2016,22.51035,malongo-west,127,12,12,persistent,2.178
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2017,19.375249,malongo-west,115,12,12,persistent,1.8746
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2018,4.868874,malongo-west,100,12,12,persistent,0.4711
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2019,2.091517,malongo-west,97,10,12,persistent,0.2024
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2020,0.453823,malongo-west,94,6,11,intermittent,0.0439
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2021,0.376294,malongo-west,145,5,12,intermittent,0.0364
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2022,0.469551,malongo-west,132,5,12,intermittent,0.0454
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2023,2.831603,malongo-west,190,4,11,intermittent,0.274
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2024,0.205245,malongo-west,282,5,12,intermittent,0.0199
+s_2139,Malongo West,Chevron,OIL,OFFSHORE,Small,-5.412513,12.049049,2025,0.197704,malongo-west,255,4,12,intermittent,0.0191
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2012,14.877004,mondo,,,,,1.4394
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2013,30.652141,mondo,,,,,2.9657
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.159956,11.270607,2014,73.585548,mondo,,,,,7.1197
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.159956,11.270607,2015,189.567895,mondo,,,,,18.3413
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.159956,11.270607,2016,143.664375,mondo,,,,,13.9
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.159956,11.270607,2017,78.742996,mondo,,,,,7.6187
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2018,48.031188,mondo,,,,,4.6472
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.159956,11.270607,2019,64.63373,mondo,,,,,6.2535
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2020,33.205445,mondo,,,,,3.2127
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2021,28.75204,mondo,,,,,2.7819
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2022,20.4141,mondo,,,,,1.9751
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2023,33.42851,mondo,,,,,3.2343
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2024,25.18381,mondo,,,,,2.4366
+s_2028,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.159956,11.270607,2025,40.636201,mondo,,,,,3.9317
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2012,14.47083,mondo,,,,,1.4001
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2013,8.36596,mondo,,,,,0.8094
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2014,33.639648,mondo,,,,,3.2548
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.158409,11.263906,2015,76.32929,mondo,,,,,7.3851
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Medium,-6.158409,11.263906,2016,53.418595,mondo,,,,,5.1684
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2017,24.034914,mondo,,,,,2.3255
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2018,17.818353,mondo,,,,,1.724
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2019,19.628917,mondo,,,,,1.8992
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2020,11.387023,mondo,,,,,1.1017
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2021,7.753779,mondo,,,,,0.7502
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2022,5.400408,mondo,,,,,0.5225
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2023,8.774428,mondo,,,,,0.849
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2024,6.54987,mondo,,,,,0.6337
+s_2208,Mondo,ExxonMobil,OIL,OFFSHORE,Small,-6.158409,11.263906,2025,14.000085,mondo,,,,,1.3546
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2012,10.84863,n-dola,121,8,10,persistent,1.0496
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2013,6.782155,n-dola,123,8,12,intermittent,0.6562
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2014,1.787394,n-dola,106,10,12,persistent,0.1729
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2015,15.535321,n-dola,102,7,12,intermittent,1.5031
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2016,3.774441,n-dola,116,5,12,intermittent,0.3652
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2017,0.066575,n-dola,112,3,12,intermittent,0.0064
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2018,0.0,n-dola,125,0,12,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2019,0.0,n-dola,118,0,12,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2020,0.0,n-dola,110,0,11,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2021,0.0,n-dola,214,0,12,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2022,0.0,n-dola,170,0,12,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2023,0.0,n-dola,207,0,12,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2024,0.0,n-dola,335,0,12,undetected,0.0
+s_2224,N'Dola,Chevron,OIL,OFFSHORE,Small,-5.69081,11.767444,2025,0.0,n-dola,319,0,12,undetected,0.0
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Medium,-6.212956,12.395236,2012,58.456098,n-zombo,154,10,10,persistent,5.6558
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Medium,-6.212956,12.395236,2013,66.752132,n-zombo,172,11,12,persistent,6.4585
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2014,35.86655,n-zombo,132,8,12,intermittent,3.4702
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2015,6.701358,n-zombo,126,3,12,intermittent,0.6484
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Medium,-6.212956,12.395236,2016,68.902135,n-zombo,179,12,12,persistent,6.6665
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2017,42.926206,n-zombo,171,12,12,persistent,4.1533
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2018,31.631498,n-zombo,139,11,12,persistent,3.0605
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2019,43.919489,n-zombo,148,11,12,persistent,4.2494
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Medium,-6.212956,12.395236,2020,67.594796,n-zombo,143,12,12,persistent,6.54
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2021,28.612717,n-zombo,248,11,12,persistent,2.7684
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2022,8.958112,n-zombo,250,12,12,persistent,0.8667
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2023,6.616632,n-zombo,168,12,12,persistent,0.6402
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2024,9.144499,n-zombo,240,9,10,persistent,0.8848
+s_2177,N'Zombo,Etu Energias,OIL,ONSHORE,Small,-6.212956,12.395236,2025,16.893686,n-zombo,212,12,12,persistent,1.6345
+m_30,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.417042,11.664763,2012,487.915745,nemba,155,10,10,persistent,47.2075
+m_30,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.417042,11.664763,2013,287.423243,nemba,174,11,12,persistent,27.8092
+m_30,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.417042,11.664763,2014,270.192262,nemba,145,12,12,persistent,26.142
+m_30,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.417042,11.664763,2015,197.38928,nemba,130,12,12,persistent,19.0981
+m_30,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.417042,11.664763,2016,120.450352,nemba,167,12,12,persistent,11.654
+m_30,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.417042,11.664763,2017,110.572469,nemba,143,12,12,persistent,10.6983
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2018,47.974536,nemba,115,12,12,persistent,4.6417
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2019,8.777364,nemba,114,11,12,persistent,0.8492
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2020,3.345321,nemba,104,10,11,persistent,0.3237
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2021,10.614108,nemba,183,12,12,persistent,1.027
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2022,10.225732,nemba,159,11,12,persistent,0.9894
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2023,6.197631,nemba,212,11,11,persistent,0.5996
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2024,5.371682,nemba,293,12,12,persistent,0.5197
+m_30,Nemba,Chevron,OIL,OFFSHORE,Small,-5.417042,11.664763,2025,11.285188,nemba,301,12,12,persistent,1.0919
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.368309,11.662651,2012,103.124944,nemba,132,10,10,persistent,9.9777
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.368309,11.662651,2013,124.934886,nemba,164,12,12,persistent,12.0879
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.368309,11.662651,2014,106.670429,nemba,134,12,12,persistent,10.3207
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2015,24.115456,nemba,113,12,12,persistent,2.3333
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2016,12.481623,nemba,148,12,12,persistent,1.2076
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2017,16.780532,nemba,145,12,12,persistent,1.6236
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2018,14.264303,nemba,100,12,12,persistent,1.3801
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2019,7.727415,nemba,103,12,12,persistent,0.7477
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2020,5.589697,nemba,102,12,12,persistent,0.5408
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2021,5.69694,nemba,177,12,12,persistent,0.5512
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2022,5.466842,nemba,154,11,12,persistent,0.5289
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2023,4.549361,nemba,189,11,12,persistent,0.4402
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2024,5.667486,nemba,282,12,12,persistent,0.5483
+s_2013,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368309,11.662651,2025,4.399326,nemba,291,11,12,persistent,0.4256
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.368123,11.669193,2012,98.607119,nemba,127,10,10,persistent,9.5406
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.368123,11.669193,2013,115.54026,nemba,159,12,12,persistent,11.1789
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Medium,-5.368123,11.669193,2014,91.623528,nemba,132,12,12,persistent,8.8649
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2015,50.617939,nemba,118,12,12,persistent,4.8975
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2016,16.049172,nemba,146,12,12,persistent,1.5528
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2017,22.200981,nemba,131,12,12,persistent,2.148
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2018,9.591128,nemba,94,12,12,persistent,0.928
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2019,2.616065,nemba,104,12,12,persistent,0.2531
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2020,1.313104,nemba,107,10,12,persistent,0.127
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2021,1.603066,nemba,193,10,12,persistent,0.1551
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2022,1.1199,nemba,172,8,12,intermittent,0.1084
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2023,0.825642,nemba,197,10,12,persistent,0.0799
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2024,1.318768,nemba,284,12,12,persistent,0.1276
+s_2060,Nemba,Chevron,OIL,OFFSHORE,Small,-5.368123,11.669193,2025,3.471556,nemba,305,10,12,persistent,0.3359
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2012,4.641013,numbi,90,9,10,persistent,0.449
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2013,34.071675,numbi,130,12,12,persistent,3.2966
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2014,6.920238,numbi,90,11,12,persistent,0.6696
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2015,12.507005,numbi,96,9,12,intermittent,1.2101
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2016,10.828112,numbi,116,10,12,persistent,1.0477
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2017,8.539479,numbi,114,12,12,persistent,0.8262
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2018,3.218697,numbi,95,11,11,persistent,0.3114
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2019,1.853994,numbi,97,7,12,intermittent,0.1794
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2020,1.478891,numbi,90,8,11,intermittent,0.1431
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2021,2.02269,numbi,168,9,12,intermittent,0.1957
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2022,0.434408,numbi,140,4,12,intermittent,0.042
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2023,1.306149,numbi,206,2,12,sporadic,0.1264
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2024,0.08344,numbi,282,4,12,intermittent,0.0081
+s_2103,Numbi,Chevron,OIL,OFFSHORE,Small,-5.324786,11.916856,2025,0.262561,numbi,279,2,12,sporadic,0.0254
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2012,37.403424,pacassa-block-3-05,132,10,10,persistent,3.6189
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2013,38.794377,pacassa-block-3-05,163,12,12,persistent,3.7535
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2014,27.26733,pacassa-block-3-05,122,8,12,intermittent,2.6382
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2015,40.467483,pacassa-block-3-05,119,12,12,persistent,3.9154
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2016,39.232186,pacassa-block-3-05,149,12,12,persistent,3.7958
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2017,44.97079,pacassa-block-3-05,138,12,12,persistent,4.3511
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2018,34.086662,pacassa-block-3-05,136,12,12,persistent,3.298
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2019,33.453495,pacassa-block-3-05,114,12,12,persistent,3.2367
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2020,34.41608,pacassa-block-3-05,105,12,12,persistent,3.3299
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2021,29.597654,pacassa-block-3-05,162,12,12,persistent,2.8637
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2022,38.9645,pacassa-block-3-05,132,12,12,persistent,3.7699
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2023,28.708629,pacassa-block-3-05,201,12,12,persistent,2.7777
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2024,41.243088,pacassa-block-3-05,327,12,12,persistent,3.9904
+s_2159,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.129093,12.344815,2025,37.493431,pacassa-block-3-05,335,12,12,persistent,3.6276
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.157749,12.34219,2012,109.295657,pacassa-block-3-05,135,10,10,persistent,10.5747
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.157749,12.34219,2013,65.749634,pacassa-block-3-05,163,11,12,persistent,6.3615
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.157749,12.34219,2014,51.791908,pacassa-block-3-05,123,8,12,intermittent,5.011
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.157749,12.34219,2015,71.676569,pacassa-block-3-05,125,12,12,persistent,6.935
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.157749,12.34219,2016,80.228791,pacassa-block-3-05,152,12,12,persistent,7.7624
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2017,49.578249,pacassa-block-3-05,140,10,12,persistent,4.7969
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2018,19.672286,pacassa-block-3-05,121,7,12,intermittent,1.9034
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2019,33.416182,pacassa-block-3-05,104,12,12,persistent,3.2331
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2020,34.970633,pacassa-block-3-05,105,12,12,persistent,3.3835
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2021,45.850114,pacassa-block-3-05,162,10,11,persistent,4.4362
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.157749,12.34219,2022,59.256498,pacassa-block-3-05,157,12,12,persistent,5.7333
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2023,48.107776,pacassa-block-3-05,202,12,12,persistent,4.6546
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2024,14.76534,pacassa-block-3-05,344,5,12,intermittent,1.4286
+s_2183,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.157749,12.34219,2025,45.908766,pacassa-block-3-05,326,12,12,persistent,4.4418
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2012,2.906475,pacassa-block-3-05,107,2,10,intermittent,0.2812
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2013,17.553624,pacassa-block-3-05,139,5,11,intermittent,1.6984
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2014,3.565107,pacassa-block-3-05,110,1,12,sporadic,0.3449
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2015,27.969283,pacassa-block-3-05,106,9,12,intermittent,2.7061
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2016,22.609237,pacassa-block-3-05,120,5,12,intermittent,2.1875
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2017,7.800127,pacassa-block-3-05,124,3,12,intermittent,0.7547
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2018,5.471131,pacassa-block-3-05,133,5,12,intermittent,0.5294
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2019,3.072378,pacassa-block-3-05,107,4,12,intermittent,0.2973
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2020,0.110503,pacassa-block-3-05,110,1,12,sporadic,0.0107
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2021,7.38341,pacassa-block-3-05,187,2,12,sporadic,0.7144
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2022,0.0,pacassa-block-3-05,157,0,12,undetected,0.0
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2023,2.708291,pacassa-block-3-05,218,4,12,intermittent,0.262
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2024,7.100983,pacassa-block-3-05,347,4,12,intermittent,0.687
+s_2211,Pacassa (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.09732,12.333889,2025,38.905327,pacassa-block-3-05,329,12,12,persistent,3.7642
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2012,212.513452,paladio,153,10,10,persistent,20.5614
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2013,339.887257,paladio,207,12,12,persistent,32.8853
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2014,385.65851,paladio,196,12,12,persistent,37.3138
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2015,374.310469,paladio,171,12,12,persistent,36.2158
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2016,499.910366,paladio,197,12,12,persistent,48.368
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2017,493.140429,paladio,178,12,12,persistent,47.713
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2018,375.083205,paladio,130,12,12,persistent,36.2906
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2019,157.097462,paladio,128,12,12,persistent,15.1997
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2020,94.197533,paladio,110,12,12,persistent,9.1139
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2021,246.071404,paladio,168,11,12,persistent,23.8083
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2022,242.429234,paladio,160,12,12,persistent,23.4559
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2023,197.042607,paladio,161,12,12,persistent,19.0645
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2024,118.042578,paladio,294,12,12,persistent,11.421
+s_2034,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.846705,12.112671,2025,93.883196,paladio,301,12,12,persistent,9.0835
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2012,112.595768,paladio,153,10,10,persistent,10.894
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2013,166.678603,paladio,208,12,12,persistent,16.1267
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2014,177.41287,paladio,192,12,12,persistent,17.1653
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2015,180.325923,paladio,169,12,12,persistent,17.4472
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2016,261.171852,paladio,200,12,12,persistent,25.2693
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2017,261.984397,paladio,174,12,12,persistent,25.3479
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2018,185.686472,paladio,150,12,12,persistent,17.9658
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2019,71.02967,paladio,142,12,12,persistent,6.8724
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Small,-7.84509,12.106081,2020,36.722305,paladio,124,12,12,persistent,3.553
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2021,95.441021,paladio,190,11,12,persistent,9.2342
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2022,72.832343,paladio,176,11,12,persistent,7.0468
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Medium,-7.84509,12.106081,2023,78.937327,paladio,153,12,12,persistent,7.6375
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Small,-7.84509,12.106081,2024,39.550287,paladio,297,12,12,persistent,3.8266
+s_2219,Paladio,Azule Energy,OIL,OFFSHORE,Small,-7.84509,12.106081,2025,42.876793,paladio,314,12,12,persistent,4.1485
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2012,51.371346,pambi-block-3-05,129,10,10,persistent,4.9704
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Medium,-7.173305,12.387529,2013,58.332307,pambi-block-3-05,171,12,12,persistent,5.6439
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2014,46.812953,pambi-block-3-05,139,12,12,persistent,4.5293
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2015,45.139772,pambi-block-3-05,115,12,12,persistent,4.3674
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2016,27.842102,pambi-block-3-05,152,12,12,persistent,2.6938
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2017,20.820541,pambi-block-3-05,138,12,12,persistent,2.0145
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2018,11.696647,pambi-block-3-05,119,12,12,persistent,1.1317
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2019,18.87835,pambi-block-3-05,105,11,12,persistent,1.8265
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2020,17.149105,pambi-block-3-05,97,11,11,persistent,1.6592
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2021,17.245397,pambi-block-3-05,158,11,12,persistent,1.6686
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2022,17.427248,pambi-block-3-05,140,12,12,persistent,1.6861
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2023,9.981511,pambi-block-3-05,214,12,12,persistent,0.9657
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2024,19.907425,pambi-block-3-05,331,11,12,persistent,1.9261
+m_28a,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.173305,12.387529,2025,7.011489,pambi-block-3-05,366,8,12,intermittent,0.6784
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2012,50.813025,pambi-block-3-05,132,10,10,persistent,4.9163
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2013,34.04015,pambi-block-3-05,163,12,12,persistent,3.2935
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2014,29.959761,pambi-block-3-05,135,12,12,persistent,2.8987
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2015,19.820241,pambi-block-3-05,111,12,12,persistent,1.9177
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2016,8.98638,pambi-block-3-05,140,12,12,persistent,0.8695
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2017,6.082298,pambi-block-3-05,133,12,12,persistent,0.5885
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2018,3.844464,pambi-block-3-05,116,11,12,persistent,0.372
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2019,5.005138,pambi-block-3-05,100,10,12,persistent,0.4843
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2020,5.052183,pambi-block-3-05,90,9,11,persistent,0.4888
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2021,7.263195,pambi-block-3-05,164,10,12,persistent,0.7027
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2022,4.360612,pambi-block-3-05,151,10,12,persistent,0.4219
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2023,2.243595,pambi-block-3-05,220,11,12,persistent,0.2171
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2024,7.243525,pambi-block-3-05,343,11,12,persistent,0.7008
+m_28b,Pambi (Block 3/05),Sonangol P&P,OIL,OFFSHORE,Small,-7.17022,12.380895,2025,1.827668,pambi-block-3-05,368,9,12,intermittent,0.1768
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2012,40.22122,perpetua,133,10,10,persistent,3.8915
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2013,13.85804,perpetua,158,12,12,persistent,1.3408
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2014,30.015511,perpetua,138,11,12,persistent,2.9041
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2015,13.219781,perpetua,123,12,12,persistent,1.2791
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2016,38.791218,perpetua,142,12,12,persistent,3.7532
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2017,34.924346,perpetua,147,12,12,persistent,3.3791
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2018,13.874386,perpetua,112,12,12,persistent,1.3424
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2019,25.147784,perpetua,119,11,12,persistent,2.4331
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2020,11.570799,perpetua,113,12,12,persistent,1.1195
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2021,11.160939,perpetua,183,12,12,persistent,1.0799
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2022,11.070323,perpetua,174,11,11,persistent,1.0711
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2023,12.009642,perpetua,163,11,12,persistent,1.162
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2024,6.844419,perpetua,301,11,12,persistent,0.6622
+s_2202,Perpetua,TotalEnergies,OIL,OFFSHORE,Small,-7.588007,12.104963,2025,14.698234,perpetua,315,10,12,persistent,1.4221
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2012,10.854047,quinfuquena,126,10,10,persistent,1.0502
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2013,12.9899,quinfuquena,151,11,12,persistent,1.2568
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2014,8.572682,quinfuquena,120,7,12,intermittent,0.8294
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2015,0.841804,quinfuquena,114,3,12,intermittent,0.0814
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2016,22.509578,quinfuquena,166,12,12,persistent,2.1779
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2017,33.884465,quinfuquena,156,12,12,persistent,3.2784
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2018,19.486718,quinfuquena,137,11,12,persistent,1.8854
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2019,21.430507,quinfuquena,142,11,12,persistent,2.0735
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2020,3.78347,quinfuquena,139,11,12,persistent,0.3661
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2021,20.679192,quinfuquena,234,9,11,persistent,2.0008
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2022,23.992097,quinfuquena,199,11,12,persistent,2.3213
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2023,12.392097,quinfuquena,183,9,12,intermittent,1.199
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2024,25.824671,quinfuquena,220,8,11,intermittent,2.4986
+s_2068,Quinfuquena,Etu Energias,OIL,ONSHORE,Small,-6.240071,12.358961,2025,19.424597,quinfuquena,183,11,12,persistent,1.8794
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2012,3.774486,quinguila,118,9,10,persistent,0.3652
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2013,2.862277,quinguila,137,11,12,persistent,0.2769
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2014,1.520166,quinguila,106,6,12,intermittent,0.1471
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2015,0.162263,quinguila,116,3,12,intermittent,0.0157
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2016,3.568151,quinguila,145,12,12,persistent,0.3452
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2017,1.953538,quinguila,138,12,12,persistent,0.189
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2018,1.842561,quinguila,135,10,12,persistent,0.1783
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2019,1.06622,quinguila,124,11,12,persistent,0.1032
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2020,2.140846,quinguila,140,11,12,persistent,0.2071
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2021,3.568276,quinguila,213,11,12,persistent,0.3452
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2022,2.613099,quinguila,197,11,12,persistent,0.2528
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2023,1.848555,quinguila,259,12,12,persistent,0.1789
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2024,1.891224,quinguila,370,12,12,persistent,0.183
+s_2035,Quinguila,Etu Energias,OIL,ONSHORE,Small,-6.319961,12.536808,2025,1.034508,quinguila,382,12,12,persistent,0.1001
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2012,153.553772,sanha,132,10,10,persistent,14.8569
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2013,121.427381,sanha,159,12,12,persistent,11.7485
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2014,118.461187,sanha,142,12,12,persistent,11.4615
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2015,275.574566,sanha,138,12,12,persistent,26.6628
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2016,129.454957,sanha,162,12,12,persistent,12.5252
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2017,119.874996,sanha,149,12,12,persistent,11.5983
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2018,91.943209,sanha,143,12,12,persistent,8.8958
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2019,61.653923,sanha,128,11,12,persistent,5.9652
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2020,78.384131,sanha,117,10,10,persistent,7.5839
+m_32,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.659621,11.80956,2021,65.224233,sanha,172,10,11,persistent,6.3107
+m_32,Sanha,Chevron,OIL,OFFSHORE,Small,-5.659621,11.80956,2022,47.317401,sanha,137,12,12,persistent,4.5781
+m_32,Sanha,Chevron,OIL,OFFSHORE,Small,-5.659621,11.80956,2023,18.960088,sanha,191,11,12,persistent,1.8345
+m_32,Sanha,Chevron,OIL,OFFSHORE,Small,-5.659621,11.80956,2024,13.433835,sanha,310,12,12,persistent,1.2998
+m_32,Sanha,Chevron,OIL,OFFSHORE,Small,-5.659621,11.80956,2025,18.443038,sanha,287,12,12,persistent,1.7844
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2012,17.823457,sanha,109,10,10,persistent,1.7245
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2013,16.704075,sanha,128,10,12,persistent,1.6162
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2014,23.015718,sanha,115,11,12,persistent,2.2268
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Medium,-5.67949,11.813653,2015,81.814797,sanha,111,11,12,persistent,7.9159
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2016,6.962185,sanha,121,8,12,intermittent,0.6736
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2017,6.778641,sanha,115,10,12,persistent,0.6559
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2018,0.698952,sanha,112,10,12,persistent,0.0676
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2019,0.690717,sanha,117,9,12,intermittent,0.0668
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2020,2.106794,sanha,101,8,10,persistent,0.2038
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2021,0.671379,sanha,203,10,12,persistent,0.065
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2022,0.182434,sanha,161,6,12,intermittent,0.0177
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2023,0.162982,sanha,203,9,12,intermittent,0.0158
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2024,0.070884,sanha,336,10,12,persistent,0.0069
+s_2081a,Sanha,Chevron,OIL,OFFSHORE,Small,-5.67949,11.813653,2025,0.078454,sanha,310,9,12,intermittent,0.0076
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2012,1.222547,sanha,106,7,10,intermittent,0.1183
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2013,2.883913,sanha,125,6,12,intermittent,0.279
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2014,7.286328,sanha,111,8,12,intermittent,0.705
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2015,13.555484,sanha,107,6,12,intermittent,1.3115
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2016,5.014712,sanha,122,6,12,intermittent,0.4852
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2017,1.329675,sanha,114,5,12,intermittent,0.1287
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2018,0.071119,sanha,125,4,12,intermittent,0.0069
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2019,0.098485,sanha,115,5,12,intermittent,0.0095
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2020,0.507174,sanha,105,5,10,intermittent,0.0491
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2021,0.01067,sanha,209,3,12,intermittent,0.001
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2022,0.024051,sanha,166,1,12,sporadic,0.0023
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2023,0.005791,sanha,206,1,12,sporadic,0.0006
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2024,0.154366,sanha,339,2,12,sporadic,0.0149
+s_2081b,Sanha,Chevron,OIL,OFFSHORE,Small,-5.6827,11.822341,2025,0.020276,sanha,311,1,12,sporadic,0.002
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2012,22.992369,sulele-south,114,10,10,persistent,2.2246
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2013,2.270973,sulele-south,134,8,12,intermittent,0.2197
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2014,0.684744,sulele-south,87,4,11,intermittent,0.0663
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2015,0.0,sulele-south,91,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2016,0.0,sulele-south,128,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2017,0.0,sulele-south,124,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2018,0.0,sulele-south,114,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2019,0.0,sulele-south,111,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2020,0.0,sulele-south,104,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2021,0.0,sulele-south,172,0,11,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2022,0.0,sulele-south,154,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2023,0.0,sulele-south,243,0,12,undetected,0.0
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2024,0.252518,sulele-south,325,4,12,intermittent,0.0244
+s_2182,Sulele South,Etu Energias,OIL,OFFSHORE,Small,-6.816933,12.505607,2025,5.416048,sulele-south,326,12,12,persistent,0.524
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2012,34.301023,takula,112,10,10,persistent,3.3187
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2013,35.471516,takula,133,12,12,persistent,3.432
+s_2031,Takula,Chevron,OIL,OFFSHORE,Medium,-5.252674,11.84875,2014,62.827493,takula,112,12,12,persistent,6.0788
+s_2031,Takula,Chevron,OIL,OFFSHORE,Medium,-5.252674,11.84875,2015,52.1854,takula,104,12,12,persistent,5.0491
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2016,46.453385,takula,128,12,12,persistent,4.4945
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2017,15.273016,takula,113,12,12,persistent,1.4777
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2018,15.888313,takula,101,11,12,persistent,1.5372
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2019,21.97477,takula,94,12,12,persistent,2.1261
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2020,10.929353,takula,87,11,11,persistent,1.0575
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2021,35.116553,takula,144,11,11,persistent,3.3976
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2022,6.757189,takula,124,11,12,persistent,0.6538
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2023,4.210508,takula,194,11,12,persistent,0.4074
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2024,8.440221,takula,263,11,12,persistent,0.8166
+s_2031,Takula,Chevron,OIL,OFFSHORE,Small,-5.252674,11.84875,2025,3.902894,takula,261,12,12,persistent,0.3776
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2012,1.471536,takula,101,9,10,persistent,0.1424
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2013,3.562265,takula,126,11,12,persistent,0.3447
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2014,4.472684,takula,96,12,12,persistent,0.4327
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2015,3.618981,takula,86,11,12,persistent,0.3501
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2016,6.398129,takula,114,10,12,persistent,0.619
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2017,0.321647,takula,108,4,12,intermittent,0.0311
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2018,0.997227,takula,94,8,11,intermittent,0.0965
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2019,0.959192,takula,100,9,12,intermittent,0.0928
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2020,0.683045,takula,97,7,12,intermittent,0.0661
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2021,0.189528,takula,167,5,12,intermittent,0.0183
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2022,0.091687,takula,137,5,12,intermittent,0.0089
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2023,0.177087,takula,205,5,12,intermittent,0.0171
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2024,0.144648,takula,259,6,12,intermittent,0.014
+s_2033,Takula,Chevron,OIL,OFFSHORE,Small,-5.241971,11.828844,2025,0.197143,takula,264,3,12,intermittent,0.0191
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Small,-6.242123,10.73152,2012,25.139352,venus,,,,,2.4323
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2013,311.682418,venus,,,,,30.1563
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2014,425.642301,venus,,,,,41.1824
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2015,388.374376,venus,,,,,37.5766
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2016,189.958092,venus,,,,,18.3791
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2017,177.121153,venus,,,,,17.1371
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2018,187.931759,venus,,,,,18.183
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2019,210.754442,venus,,,,,20.3912
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2020,108.409741,venus,,,,,10.489
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2021,70.210338,venus,,,,,6.7931
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Small,-6.242123,10.73152,2022,19.144383,venus,,,,,1.8523
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2023,132.768823,venus,,,,,12.8458
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Medium,-6.242123,10.73152,2024,56.685402,venus,,,,,5.4845
+s_2178,Venus,Azule Energy,OIL,OFFSHORE,Small,-6.242123,10.73152,2025,36.127267,venus,,,,,3.4954
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2012,1.741578,wamba,95,2,10,intermittent,0.1685
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2013,0.02303,wamba,114,1,12,sporadic,0.0022
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2014,0.143065,wamba,83,2,12,sporadic,0.0138
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2015,0.122196,wamba,85,3,12,intermittent,0.0118
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2016,0.171628,wamba,112,1,12,sporadic,0.0166
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2017,0.086183,wamba,102,1,12,sporadic,0.0083
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2018,0.355457,wamba,104,9,12,intermittent,0.0344
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2019,0.152951,wamba,98,7,11,intermittent,0.0148
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2020,0.245206,wamba,94,3,11,intermittent,0.0237
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2021,0.199431,wamba,163,7,12,intermittent,0.0193
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2022,0.192999,wamba,140,4,12,intermittent,0.0187
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2023,0.871254,wamba,205,5,12,intermittent,0.0843
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2024,0.014852,wamba,261,3,12,intermittent,0.0014
+s_2092,Wamba,Chevron,OIL,OFFSHORE,Small,-5.208638,11.832266,2025,0.134982,wamba,266,8,12,intermittent,0.0131
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Medium,-7.590125,12.111465,2012,55.793303,zinia,137,10,10,persistent,5.3982
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2013,45.865987,zinia,165,12,12,persistent,4.4377
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Medium,-7.590125,12.111465,2014,55.178282,zinia,144,12,12,persistent,5.3387
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2015,39.01259,zinia,121,12,12,persistent,3.7746
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Medium,-7.590125,12.111465,2016,72.60892,zinia,151,12,12,persistent,7.0252
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Medium,-7.590125,12.111465,2017,72.19659,zinia,157,12,12,persistent,6.9853
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2018,35.946206,zinia,112,12,12,persistent,3.4779
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2019,50.688316,zinia,118,12,12,persistent,4.9043
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2020,37.732592,zinia,104,12,12,persistent,3.6508
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2021,34.355262,zinia,156,12,12,persistent,3.324
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2022,37.745713,zinia,165,11,11,persistent,3.652
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2023,29.033112,zinia,156,12,12,persistent,2.8091
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2024,16.46876,zinia,288,12,12,persistent,1.5934
+s_2017,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.590125,12.111465,2025,24.342253,zinia,309,12,12,persistent,2.3552
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2012,0.109532,zinia,119,4,10,intermittent,0.0106
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2013,0.057927,zinia,152,3,12,intermittent,0.0056
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2014,0.087091,zinia,133,4,12,intermittent,0.0084
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2015,0.995058,zinia,117,9,12,intermittent,0.0963
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2016,0.398012,zinia,124,6,12,intermittent,0.0385
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2017,0.175652,zinia,124,4,12,intermittent,0.017
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2018,0.182715,zinia,125,8,12,intermittent,0.0177
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2019,0.44409,zinia,117,8,12,intermittent,0.043
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2020,1.589953,zinia,114,12,12,persistent,0.1538
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2021,0.262457,zinia,173,7,12,intermittent,0.0254
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2022,0.762302,zinia,190,12,12,persistent,0.0738
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2023,0.72141,zinia,185,11,12,persistent,0.0698
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2024,0.934109,zinia,305,11,12,persistent,0.0904
+s_2045,Zinia,TotalEnergies,OIL,OFFSHORE,Small,-7.543568,12.167289,2025,0.143617,zinia,328,6,12,intermittent,0.0139

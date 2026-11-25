@@ -1,0 +1,15 @@
+# Local environments and installed packages
+**/.venv/
+**/node_modules/
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Generated frontend output and TypeScript cache
+**/dist/
+**/dist-ssr/
+**/.vite/
+**/*.tsbuildinfo
+
+# Source datasets kept outside the application checkpoint
+/anoi-backend/Dados_Brutos/

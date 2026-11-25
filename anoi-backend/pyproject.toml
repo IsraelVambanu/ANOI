@@ -1,0 +1,14 @@
+[project]
+name = "anoi-backend"
+version = "1.0.0"
+description = "ANOI - Angola Opportunity Intelligence: API de triagem de oportunidades de valorização do gás associado"
+requires-python = ">=3.10"
+dependencies = ["Flask>=3.0,<4", "pandas>=2.2,<4", "numpy>=1.26"]
+
+[project.optional-dependencies]
+prod = ["gunicorn>=22.0"]
+dev = ["pytest>=8.0", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,8 @@
+{
+  "_nota": "Avaliacoes manuais da equipa ANOI. As notas sao ILUSTRATIVAS (proposta, seccao 6) e nao uma recomendacao de investimento. Chaves de 'confianca': bloco_operador, destino, distancia, capacidade, direitos, serie (1 = completo, 0.5 = parcial, 0 = em falta).",
+  "lombo-east": {
+    "origem": "Proposta ANOI, seccao 6 (notas ilustrativas da equipa)",
+    "notas": {"persistencia": 4, "magnitude": 5, "producao": 3, "infra": 3, "economico": 3},
+    "confianca": {"bloco_operador": 0, "destino": 0.5, "distancia": 0.5, "capacidade": 0.5, "direitos": 0, "serie": 1}
+  }
+}

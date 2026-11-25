@@ -1,0 +1,29 @@
+{
+  "gerado_em": "2026-11-25T01:00:31+00:00",
+  "pais": "Angola",
+  "linhas_locais": 1050,
+  "tochas": 75,
+  "locais_nomeados": 48,
+  "anos": [
+    2012,
+    2025
+  ],
+  "entradas": {
+    "Flare-Volume-Estimates-by-individual-Flare-Location-2012-2025.xlsx": {
+      "bytes": 47115914,
+      "sha256": "8b6052d23c09584d5964d6549026961b5ee8529b9b882edb4073fd6e9bc40354"
+    },
+    "Flare-volume-and-intensity-estimates-2012-2025.xlsx": {
+      "bytes": 78034,
+      "sha256": "dae0c289b3539d29c210676d5a0eea6904b10d3e9baac81c1100717c7b3aa405"
+    },
+    "annual_flare_site_records.csv": {
+      "bytes": 27787381,
+      "sha256": "a462555fcb03ecfa37bb1e04ed28127121bcdaaefa3c8a04a790f291eb2001cb"
+    }
+  },
+  "saidas": {
+    "angola_locais.csv": "55f613a5d113b916190d256c5d4aab92330e6dd17e5edb95b745d0baa2c9aef4",
+    "angola_pais.csv": "80650d49d377703ff1c141c86c6d8a0bd65ff0ab097a83d7047f4e16b2655ebb"
+  }
+}

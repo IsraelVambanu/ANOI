@@ -1,0 +1,5 @@
+nome,tipo,lat,lon,capacidade,bloco,operador,fonte,data_acesso,estado,observacoes
+Sangos/Cinguvu,campo,-6.272,11.2208,,15/06,Azule Energy,GEM wiki (Sangos/Cinguvu),2026-11-25,aproximado,Coordenada do guia de construção; a tocha de Cinguvu no ficheiro GFMR está a cerca de 20 km
+Angola LNG (Soyo),terminal de GNL,-6.1177,12.3381,"5,2 Mtpa (uma linha)",,Angola LNG,GEM wiki (Angola LNG Terminal); coordenada média das tochas Angola LNG no ficheiro GFMR,2026-11-25,aproximado,Coordenada das tochas do Angola LNG (não é o limite da fábrica); capacidade livre desconhecida em fonte aberta
+Fábrica NGC (Soyo),tratamento de gás,,,400 MMscf/d,,New Gas Consortium,Oil & Gas Journal (referência [3] da proposta),2026-11-25,por verificar,Comissionada em Novembro de 2025 segundo a proposta; coordenadas por preencher
+Gasoduto para Angola LNG,gasoduto planeado,,,,,,"Banco Mundial, Global Gas Flaring Tracker 2026 (referência [1] da proposta)",2026-11-25,por verificar,Sem traçado em fonte aberta; descrito como em planeamento para o gás de Lombo East
