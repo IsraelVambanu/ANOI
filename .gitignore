@@ -13,3 +13,14 @@
 
 # Source datasets kept outside the application checkpoint
 /anoi-backend/Dados_Brutos/
+
+
+# Local reference material (not required to build or run ANOI)
+/*.pdf
+/Detalhes/
+/PJ/
+/FRONT/VESÕES/
+
+# Downloaded template archives and unused starter copy
+/FRONT/TAMPLATES/*.zip
+/FRONT/TAMPLATES/free-react-tailwind-admin-dashboard-main/
