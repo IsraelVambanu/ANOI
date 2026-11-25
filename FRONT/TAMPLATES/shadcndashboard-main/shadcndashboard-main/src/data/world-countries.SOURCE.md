@@ -1,0 +1,1 @@
+World country outlines: Natural Earth, ne_110m_admin_0_countries.geojson (scale 1:110m). Source: https://github.com/nvkelso/natural-earth-vector/tree/master/geojson. Retrieved 2026-11-25. Geometry is simplified only by removing unused properties; coordinates are unchanged.

@@ -145,9 +145,10 @@ When adding a new feature that needs data, mirror the blog/notes/ticket pattern:
 
 ## Linting
 
-ESLint config is `.eslintrc.cjs` (legacy config format, not flat config):
+ESLint uses the flat config in `eslint.config.js`:
 
-- Extends `eslint:recommended`, `plugin:@typescript-eslint/recommended`, `plugin:react-hooks/recommended`
+- Applies ESLint recommended, TypeScript ESLint recommended, and React Hooks recommended rules to ANOI modules (the original dashboard template contains separate legacy examples)
+- `@typescript-eslint/no-explicit-any` remains disabled in ANOI modules until shared response types are added for versioned API payloads
 - `react-refresh/only-export-components` is a warning
 - `npm run lint` runs with `--max-warnings 0` — treat warnings as build-breaking
 
