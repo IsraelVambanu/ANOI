@@ -3,8 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111713" />
+    <meta name="theme-color" content="#0a1b2e" />
+    <script>
+      (function(){try{var t=localStorage.getItem("anoi-theme-v2")||localStorage.getItem("anoi-theme");if(t==="night")t="escuro";if(t==="atlantic")t="claro";if(["claro","escuro","sonangol","offshore"].indexOf(t)<0)t="offshore";document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",{claro:"#f1f4f2",escuro:"#0f1512",sonangol:"#1e2024",offshore:"#0a1b2e"}[t])}catch(e){}})();
+    </script>
     <meta name="description" content="ANOI — Angola Opportunity Intelligence" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" />
     <link rel="icon" type="image/svg+xml" href="/anoi-favicon.svg?v=2" />
     <title>ANOI · Angola Opportunity Intelligence</title>
   </head>
