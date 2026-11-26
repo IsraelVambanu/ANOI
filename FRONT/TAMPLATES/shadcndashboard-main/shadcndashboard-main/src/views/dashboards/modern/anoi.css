@@ -362,3 +362,28 @@ body{margin:0!important;background:var(--ag)!important;color:var(--at)!important
 .anoi-breakeven-table>div:first-child{font-size:11px}
 @media(max-width:980px){.anoi-priority,.anoi-sim{grid-template-columns:minmax(0,1fr)}.anoi-priority-leaders{grid-template-columns:1fr 1fr 1fr}}
 @media(max-width:680px){.anoi-priority-leaders{grid-template-columns:1fr}.anoi-breakeven-metrics{grid-template-columns:1fr}.anoi-body p{font-size:14px!important}.anoi-priority-actions .anoi-cta,.anoi-calculate-button{width:100%;white-space:normal;height:auto;min-height:48px}}
+
+/* Tema Atlântico alternável; mantém as cores de sinalização geográfica. */
+.anoi-theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:0 12px;border:1px solid var(--ab);border-radius:9px;background:var(--ap);color:var(--at);font:600 12px Manrope,sans-serif;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.anoi-theme-toggle:hover{transform:translateY(-1px);border-color:var(--lime);box-shadow:0 4px 14px #0002}
+.anoi-shell[data-theme="atlantic"]{--ag:#edf1e8;--ap:#fffefa;--ab:#ccd8d0;--at:#18343a;--am:#53696a;--lime:#087d78;--amber:#b65335;background:#edf1e8!important;color:#18343a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-side{background:#f7f8f2!important;border-color:#ccd8d0!important}
+.anoi-shell[data-theme="atlantic"] .anoi-main{background:#edf1e8!important;color:#18343a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-top{background:#fbfcf8f2!important;border-color:#ccd8d0!important;color:#405a5e!important}
+.anoi-shell[data-theme="atlantic"] .anoi-top b,.anoi-shell[data-theme="atlantic"] .anoi-top>span{color:#405a5e!important}
+.anoi-shell[data-theme="atlantic"] .anoi-side-caption,.anoi-shell[data-theme="atlantic"] .anoi-side nav>section>small,.anoi-shell[data-theme="atlantic"] .anoi-nav-reference>small{color:#587070!important}
+.anoi-shell[data-theme="atlantic"] .anoi-link{color:#456064!important}
+.anoi-shell[data-theme="atlantic"] .anoi-link:hover{background:#e6eee8!important;color:#15363a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-link.selected{background:#dcebe2!important;color:#075f5c!important;box-shadow:inset 3px 0 #087d78!important}
+.anoi-shell[data-theme="atlantic"] .anoi-link-copy small,.anoi-shell[data-theme="atlantic"] .anoi-side-foot small{color:#637878!important}
+.anoi-shell[data-theme="atlantic"] .anoi-side-foot{background:#fffefa!important;border-color:#ccd8d0!important;color:#304d50!important}
+.anoi-shell[data-theme="atlantic"] .anoi-body{color:#18343a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-body p,.anoi-shell[data-theme="atlantic"] .anoi-card p{color:#53696a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-card,.anoi-shell[data-theme="atlantic"] .anoi-map3d-card,.anoi-shell[data-theme="atlantic"] .metric,.anoi-shell[data-theme="atlantic"] .anoi-map3d-summary>div{background:#fffefa!important;border-color:#ccd8d0!important;color:#18343a!important;box-shadow:0 8px 22px #173c3510}
+.anoi-shell[data-theme="atlantic"] .anoi-card h1,.anoi-shell[data-theme="atlantic"] .anoi-card h2,.anoi-shell[data-theme="atlantic"] .anoi-card h3,.anoi-shell[data-theme="atlantic"] .anoi-map3d-card h3,.anoi-shell[data-theme="atlantic"] .anoi-map3d-card b{color:#18343a}
+.anoi-shell[data-theme="atlantic"] .anoi-head h1,.anoi-shell[data-theme="atlantic"] .anoi-head p,.anoi-shell[data-theme="atlantic"] .anoi-map3d-head h1,.anoi-shell[data-theme="atlantic"] .anoi-map3d-head p{color:#18343a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-map3d-stage{background:#0d1918!important}
+.anoi-shell[data-theme="atlantic"] input,.anoi-shell[data-theme="atlantic"] select,.anoi-shell[data-theme="atlantic"] textarea{background:#fffefa!important;border-color:#b9cbc2!important;color:#18343a!important}
+.anoi-shell[data-theme="atlantic"] .anoi-theme-toggle{background:#e1ece6;border-color:#b6cbc0;color:#075f5c}
+.anoi-shell[data-theme="atlantic"] .anoi-body footer{border-color:#ccd8d0!important;color:#627777!important}
+@media(max-width:650px){.anoi-theme-toggle{min-height:34px;padding:0 9px}.anoi-theme-toggle span{display:none}}
