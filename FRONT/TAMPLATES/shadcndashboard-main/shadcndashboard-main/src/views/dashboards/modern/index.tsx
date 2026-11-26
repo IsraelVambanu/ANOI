@@ -214,7 +214,7 @@ function readTheme(): Theme {
     const normalized = saved === "night" ? "escuro" : saved === "atlantic" ? "claro" : saved;
     if (themes.some(theme => theme.id === normalized)) return normalized as Theme;
   } catch { /* armazenamento local indisponível */ }
-  return "offshore";
+  return "sonangol";
 }
 
 const normalizeCommand = (value:string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();

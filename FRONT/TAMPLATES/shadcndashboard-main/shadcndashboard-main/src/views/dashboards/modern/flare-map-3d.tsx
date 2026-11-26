@@ -11,7 +11,7 @@ const worldCountries = worldCountriesJson as unknown as { features: WorldFeature
 type GlobeProps = {
   showGrid: boolean; showLand: boolean; showFlares: boolean; autoRotate: boolean;
   zoom: number; resetKey: number; focusId: string; onSelect: (id: string) => void;
-  locations: { slug: string; nome: string; lat: number; lon: number; volume_mm3?: number }[];
+  locations: { slug: string; nome: string; lat: number; lon: number; volume_mm3?: number; tochas?: { flare_id?: string; lat: number; lon: number; volume_mm3?: number }[] }[];
   provinces: ProvinceFeature[];
 };
 
@@ -21,7 +21,11 @@ const createWorldTexture = () => {
   canvas.height = 1024;
   const context = canvas.getContext("2d");
   if (!context) throw new Error("Não foi possível criar a textura do globo.");
-  context.fillStyle = "#e8ede9";
+  const ocean = context.createLinearGradient(0, 0, 0, canvas.height);
+  ocean.addColorStop(0, "#8abfce");
+  ocean.addColorStop(0.48, "#5c9bad");
+  ocean.addColorStop(1, "#39798d");
+  context.fillStyle = ocean;
   context.fillRect(0, 0, canvas.width, canvas.height);
   const project = (lon: number, lat: number): [number, number] => [
     ((lon + 180) / 360) * canvas.width,
@@ -30,6 +34,7 @@ const createWorldTexture = () => {
   for (const feature of worldCountries.features) {
     const polygons = (feature.geometry.type === "Polygon" ? [feature.geometry.coordinates] : feature.geometry.coordinates) as [number, number][][][];
     const isAfrica = feature.properties.continent === "Africa";
+    const isAngola = feature.properties.iso3 === "AGO";
     context.beginPath();
     for (const polygon of polygons) for (const ring of polygon) {
       ring.forEach(([lon, lat], index) => {
@@ -39,9 +44,9 @@ const createWorldTexture = () => {
       });
       context.closePath();
     }
-    context.fillStyle = isAfrica ? "#326542" : "#aeb5b1";
-    context.strokeStyle = isAfrica ? "#f2f5ee" : "#f5f6f2";
-    context.lineWidth = isAfrica ? 2 : 1.4;
+    context.fillStyle = isAngola ? "#bd8c43" : isAfrica ? "#c8bd98" : "#c2c9c4";
+    context.strokeStyle = isAngola ? "#fff0c9" : "#f4f0df";
+    context.lineWidth = isAngola ? 3 : isAfrica ? 2 : 1.4;
     context.fill("evenodd");
     context.stroke();
   }
@@ -117,25 +122,34 @@ export default function FlareGlobe({ showGrid, showLand, showFlares, autoRotate,
         const polygons = feature.geometry.type === "Polygon" ? [feature.geometry.coordinates] : feature.geometry.coordinates;
         for (const polygon of polygons) for (const boundary of polygon) {
           const coords: GeoPoint[] = (boundary as [number, number][]).map(([lon, lat]) => [lat, lon]);
-          line(coords, radius + 0.018, 0xffffff, 0.86, true);
+          line(coords, radius + 0.018, 0xffedc3, 0.9, true);
         }
       }
     }
 
-    const markers = new Map<THREE.Mesh, string>();
-    const attentionPulses: THREE.Mesh[] = [];
+    const markerRecords: { mesh: THREE.Mesh; slug: string; basePosition: THREE.Vector3 }[] = [];
+    const focusPulses: THREE.Mesh[] = [];
     if (showFlares) for (const location of locations) {
       const point = point3D(location.lat, location.lon, radius + 0.06);
       const selected = location.slug === focusId;
-      const marker = new THREE.Mesh(new THREE.SphereGeometry(selected ? 0.044 : 0.032, 20, 20), new THREE.MeshBasicMaterial({ color: selected ? 0xffcf75 : 0x8ce3c3 }));
-      marker.position.copy(point); world.add(marker); markers.set(marker, location.slug);
-      const halo = new THREE.Mesh(new THREE.TorusGeometry(selected ? 0.085 : 0.055, selected ? 0.009 : 0.005, 8, 36), new THREE.MeshBasicMaterial({ color: selected ? 0xffcf75 : 0x8ce3c3, transparent: true, opacity: selected ? 0.82 : 0.26 }));
-      halo.position.copy(point);
-      halo.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), point.clone().normalize());
-      world.add(halo);
-      if (selected) for (let i = 0; i < 2; i++) {
-        const pulse = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.006, 8, 40), new THREE.MeshBasicMaterial({ color: 0xffcf75, transparent: true, opacity: 0.75 }));
-        pulse.position.copy(point); pulse.quaternion.copy(halo.quaternion); attentionPulses.push(pulse); world.add(pulse);
+      const yearlyFlares = location.tochas?.filter(flare => Number(flare.volume_mm3) > 0) || [];
+      const flarePoints = yearlyFlares.length ? yearlyFlares : location.tochas?.length ? [] : [{ lat: location.lat, lon: location.lon }];
+      for (const flare of flarePoints) {
+        const flarePoint = point3D(flare.lat, flare.lon, radius + 0.065);
+        // Turquoise marks satellite observations; selection is shown separately in amber.
+        const flareMarker = new THREE.Mesh(new THREE.SphereGeometry(0.011, 12, 10), new THREE.MeshBasicMaterial({ color: 0x61f0d2, transparent: true, opacity: 0.9, depthWrite: false, toneMapped: false }));
+        flareMarker.position.copy(flarePoint); world.add(flareMarker);
+        markerRecords.push({ mesh: flareMarker, slug: location.slug, basePosition: flarePoint.clone() });
+      }
+      if (selected) {
+        // Keep the selected site visible without obscuring nearby coastlines or provinces.
+        const orientation = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 0, 1), point.clone().normalize());
+        const selectedMarker = new THREE.Mesh(new THREE.SphereGeometry(0.011, 12, 10), new THREE.MeshBasicMaterial({ color: 0xffd27a, transparent: true, opacity: 1, depthWrite: false, toneMapped: false }));
+        selectedMarker.position.copy(point); world.add(selectedMarker);
+        const outline = new THREE.Mesh(new THREE.TorusGeometry(0.024, 0.0018, 8, 32), new THREE.MeshBasicMaterial({ color: 0xffd27a, transparent: true, opacity: 0.9, depthWrite: false, toneMapped: false }));
+        outline.position.copy(point); outline.quaternion.copy(orientation); world.add(outline);
+        const pulse = new THREE.Mesh(new THREE.TorusGeometry(0.028, 0.0015, 8, 32), new THREE.MeshBasicMaterial({ color: 0xffd27a, transparent: true, opacity: 0.34, depthWrite: false, toneMapped: false }));
+        pulse.position.copy(point); pulse.quaternion.copy(orientation); focusPulses.push(pulse); world.add(pulse);
       }
     }
 
@@ -155,20 +169,29 @@ export default function FlareGlobe({ showGrid, showLand, showFlares, autoRotate,
     camera.lookAt(0, 0, 0);
     const orbit = new OrbitControls(camera, renderer.domElement);
     orbit.enableDamping = true; orbit.dampingFactor = 0.055; orbit.enablePan = false;
-    orbit.minDistance = 4.15; orbit.maxDistance = 9; orbit.autoRotate = false; orbit.autoRotateSpeed = 0.24;
+    orbit.minDistance = 2.5; orbit.maxDistance = 9; orbit.autoRotate = false; orbit.autoRotateSpeed = 0.24;
     orbit.saveState();
     controls.current = orbit;
 
     const raycaster = new THREE.Raycaster(), pointer = new THREE.Vector2();
+    let activeMarkerSlugs = new Map<THREE.Mesh, string[]>();
+    let visibleMarkers: THREE.Mesh[] = [];
+    let lastClusterUpdate = 0;
     const pointFromEvent = (e: PointerEvent) => {
       const rect = renderer.domElement.getBoundingClientRect();
       pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
       pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
       raycaster.setFromCamera(pointer, camera);
-      return [...markers.keys()].find(marker => raycaster.intersectObject(marker, false).length > 0) || null;
+      return visibleMarkers.find(marker => raycaster.intersectObject(marker, false).length > 0) || null;
     };
     const move = (e: PointerEvent) => { renderer.domElement.style.cursor = pointFromEvent(e) ? "pointer" : "grab"; };
-    const click = (e: PointerEvent) => { const marker = pointFromEvent(e); if (marker) selectRef.current(markers.get(marker)!); };
+    const click = (e: PointerEvent) => {
+      const marker = pointFromEvent(e);
+      if (!marker) return;
+      const slugs = activeMarkerSlugs.get(marker) || [];
+      if (slugs.length > 1) { orbit.dollyIn(1.35); orbit.update(); return; }
+      if (slugs[0]) selectRef.current(slugs[0]);
+    };
     renderer.domElement.addEventListener("pointermove", move);
     renderer.domElement.addEventListener("pointerup", click);
 
@@ -180,8 +203,68 @@ export default function FlareGlobe({ showGrid, showLand, showFlares, autoRotate,
     });
     resize.observe(host);
     renderer.setAnimationLoop((time) => {
-      attentionPulses.forEach((pulse, i) => { const phase = (time * 0.00055 + i * 0.5) % 1; pulse.scale.setScalar(0.7 + phase * 2.3); (pulse.material as THREE.MeshBasicMaterial).opacity = 0.78 * (1 - phase); });
-      orbit.update(); renderer.render(scene, camera);
+      focusPulses.forEach((pulse) => { const phase = (time * 0.00017) % 1; pulse.scale.setScalar(0.88 + phase * 0.6); (pulse.material as THREE.MeshBasicMaterial).opacity = 0.34 * (1 - phase); });
+      const distanceProgress = THREE.MathUtils.clamp((camera.position.length() - orbit.minDistance) / (orbit.maxDistance - orbit.minDistance), 0, 1);
+      const easedDistanceProgress = distanceProgress * distanceProgress * (3 - 2 * distanceProgress);
+      orbit.rotateSpeed = THREE.MathUtils.lerp(0.12, 0.55, easedDistanceProgress);
+      orbit.update();
+      // Merge overlapping satellite observations in screen space. The clusters
+      // split naturally as the user zooms in, so dense coastlines stay legible.
+      if (time - lastClusterUpdate > 90) {
+        lastClusterUpdate = time;
+        const width = renderer.domElement.clientWidth, height = renderer.domElement.clientHeight;
+        const cameraDirection = camera.position.clone().normalize();
+        const inverseWorldRotation = world.quaternion.clone().invert();
+        const candidates: { record: typeof markerRecords[number]; x: number; y: number; worldPosition: THREE.Vector3; parent: number }[] = [];
+        markerRecords.forEach(record => { record.mesh.visible = false; });
+        for (const record of markerRecords) {
+          const worldPosition = record.basePosition.clone().applyQuaternion(world.quaternion);
+          if (worldPosition.dot(cameraDirection) <= 0.03) continue;
+          const projected = worldPosition.clone().project(camera);
+          if (Math.abs(projected.x) > 1.04 || Math.abs(projected.y) > 1.04 || projected.z < -1 || projected.z > 1) continue;
+          candidates.push({ record, x: (projected.x + 1) * width / 2, y: (1 - projected.y) * height / 2, worldPosition, parent: candidates.length });
+        }
+        const root = (index: number): number => {
+          let current = index;
+          while (candidates[current].parent !== current) {
+            candidates[current].parent = candidates[candidates[current].parent].parent;
+            current = candidates[current].parent;
+          }
+          return current;
+        };
+        const cellSize = 22, cells = new Map<string, number[]>();
+        candidates.forEach((candidate, index) => {
+          const cellX = Math.floor(candidate.x / cellSize), cellY = Math.floor(candidate.y / cellSize);
+          for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) {
+            for (const otherIndex of cells.get(`${cellX + dx}:${cellY + dy}`) || []) {
+              const other = candidates[otherIndex];
+              if ((candidate.x - other.x) ** 2 + (candidate.y - other.y) ** 2 <= cellSize ** 2) {
+                const a = root(index), b = root(otherIndex);
+                if (a !== b) candidates[b].parent = a;
+              }
+            }
+          }
+          const key = `${cellX}:${cellY}`;
+          cells.set(key, [...(cells.get(key) || []), index]);
+        });
+        const groups = new Map<number, typeof candidates>();
+        candidates.forEach((candidate, index) => {
+          const key = root(index);
+          groups.set(key, [...(groups.get(key) || []), candidate]);
+        });
+        visibleMarkers = [];
+        activeMarkerSlugs = new Map();
+        for (const group of groups.values()) {
+          const representative = group[0].record.mesh;
+          const center = group.reduce((sum, point) => sum.add(point.worldPosition), new THREE.Vector3()).normalize().multiplyScalar(radius + 0.065).applyQuaternion(inverseWorldRotation);
+          representative.position.copy(center);
+          representative.visible = true;
+          const slugs = [...new Set(group.map(point => point.record.slug))];
+          activeMarkerSlugs.set(representative, slugs);
+          visibleMarkers.push(representative);
+        }
+      }
+      renderer.render(scene, camera);
     });
 
     return () => {
